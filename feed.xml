@@ -5,8 +5,24 @@
 <link>https://decision-intel.shapingtomorrow.com/</link>
 <description>Daily weak-signal scans from the Shaping Tomorrow horizon. Each scan surfaces one structural development beneath the consensus narrative, with a tier-classified evidence base and a decision posture (Monitor, Prepare, or Decide).</description>
 <language>en-gb</language>
-<lastBuildDate>Sat, 28 Nov 2026 09:30:30 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 09:30:10 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>The UK's Forecast Migration Rebound Rests on a British Outflow Not Measured Since March 2025</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-11-29-migration-rebound-on-unmeasured-outflow/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-11-29-migration-rebound-on-unmeasured-outflow/scan.html</guid>
+<pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+<category>Demographics, Migration &amp; Labour Markets</category>
+<description>The OBR's forecast rebound in UK net migration rests mainly on a British outflow the ONS has not measured since March 2025. Net migration came in at 77,000 against the OBR's 120,000 for the same year, while its path to 230,000 by mid-2031 assumes British and EU outflows ease.</description>
+</item>
+<item>
+<title>FDA Rejects a China-Led Cancer Trial as Inapplicable to US Patients, and Publishes Why</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/health-life-sciences-care-systems/2026-11-29-china-heavy-trial-needs-us-patients/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/health-life-sciences-care-systems/2026-11-29-china-heavy-trial-needs-us-patients/scan.html</guid>
+<pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+<category>Health, Life Sciences &amp; Care Systems</category>
+<description>The FDA has made where trial events occurred a published ground for refusing a China-led cancer drug. Its ivonescimab letter says 93% of PFS events came from China-enrolled patients and asks for a new multiregional trial, a ground the sponsor's own release left out.</description>
+</item>
 <item>
 <title>UK Banks and the FCA Keep Consumer AI Agents Away From the Money They Were Built to Move</title>
 <link>https://decision-intel.shapingtomorrow.com/scans/ai-automation/2026-11-28-agents-kept-from-bank-accounts/scan.html</link>
@@ -22,14 +38,6 @@
 <pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
 <category>Workforce, Skills &amp; Organisational Change</category>
 <description>UK employers have budgeted 3% pay rises for 2027 before inflation peaks near 5%, so spring settlements will mostly cut real pay. The Bank of England raised Bank Rate to 4% and named 2027 wage demands as the risk it is watching, which makes the pay round the test for further rate rises.</description>
-</item>
-<item>
-<title>Rotterdam Sheds a Fifth of Its Transshipment as North Europe's Quays Run Full</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-11-27-quay-capacity-rations-cargo/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-11-27-quay-capacity-rations-cargo/scan.html</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-<category>Transport, Logistics &amp; Supply Chains</category>
-<description>Quay space, not ship space, is now the binding constraint at North Europe's container gateways. Rotterdam shed 20% of its transshipment in nine months to protect hinterland cargo, yards at the main hubs run above 90% utilisation, and 2027's capacity surplus adds ships but no berths, so 2027-2028 contracts should price port risk even as rates fall.</description>
 </item>
 <item>
 <title>Canada's Defence Bank Signs With a Fifth of Its Capital and No Other G7 Shareholder</title>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
 <category>Geopolitics &amp; Economic Fragmentation</category>
 <description>France's 2027 budget now runs on constitutional dates, not a majority, so the fall-back route decides who is paid. An ordinance opens on 17 December 2026 and a special law could run nine to twelve months into 2027.</description>
-</item>
-<item>
-<title>EU Deforestation Rules Will Be Enforced Thinly but Severely, and Differently by Member State</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/climate-nature-food-systems/2026-10-27-eudr-thin-audits-severe-penalties/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/climate-nature-food-systems/2026-10-27-eudr-thin-audits-severe-penalties/scan.html</guid>
-<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
-<category>Climate, Nature &amp; Food Systems</category>
-<description>EU deforestation rules start on 30 December 2026 with sparse audits, heavy penalties and national laws still in draft. Germany's bill assumes a 1.8% control rate but allows up to five years' imprisonment; Ireland's scheme allows fines of up to €10m and officer liability.</description>
 </item>
 </channel>
 </rss>

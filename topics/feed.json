@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T16:35:10Z",
+  "generated": "2026-11-30T17:24:28Z",
   "source": "https://decision-intel.shapingtomorrow.com/topics/feed.json",
   "topics": [
     {
@@ -14,9 +14,17 @@
         "scan": "2026-11-25",
         "tracker": "2026-11-06",
         "di": "2026-12-02",
-        "cc": "2026-10-02"
+        "cc": "2026-12-03"
       },
       "history": [
+        {
+          "date": "2026-12-03",
+          "kind": "cross_cutter",
+          "type": "Action Triggers",
+          "title": "Tariffs and Export Licences Will Outlast This Year's Voter Backlash",
+          "summary": "Voters punished the cost of living this autumn, but the powers they targeted stayed with the White House and with the governments that license supply.",
+          "posture": ""
+        },
         {
           "date": "2026-12-02",
           "kind": "brief",

@@ -394,8 +394,9 @@
       return lc[L] + " " + (lc[L] === 1 ? L : (d.lab ? L + "s" : KIND_PL[d.k]));
     });
     var last = parts.pop();
-    el("scope").innerHTML = "Searches the " + DOCS.length + " deliverables on " + esc(IDX.topic) + " and nothing else: " +
-      esc(parts.join(", ") + (parts.length ? " and " : "") + last) + ", " + (months[0] === months[months.length - 1] ? "published in " + fmonth(months[0]) : fmonth(months[0]) + " to " + fmonth(months[months.length - 1])) + ".";
+    // 30 November 2026: the line now says the search also covers the sources the deliverables cite (it always did)
+    el("scope").innerHTML = "Searches the " + DOCS.length + " deliverables on " + esc(IDX.topic) + " (" +
+      esc(parts.join(", ") + (parts.length ? " and " : "") + last) + ", " + (months[0] === months[months.length - 1] ? "published in " + fmonth(months[0]) : fmonth(months[0]) + " to " + fmonth(months[months.length - 1])) + ") and the sources they cite, and nothing else.";
     el("built").textContent = fdate(IDX.built);
     var fk = el("f-kind");
     fk.innerHTML = '<option value="">All deliverables</option>' + order.filter(function (k) { return counts[k]; }).map(function (k) {

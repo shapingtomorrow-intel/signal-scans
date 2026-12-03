@@ -5,7 +5,7 @@
   "treat_directionally": false,
   "is_evergreen": false,
   "is_structural_anchor": false,
-  "claim_strength": "verbatim",
+  "claim_strength": "faithful_summary",
   "quote_provenance": "manually-verified",
   "date_age_band": "0-3m",
   "verbatim_quote": "den für das Jahr 2026 gesetzlich vorgegebenen Aufwuchskorridor (186.000 bis 190.000)",
@@ -28,10 +28,10 @@
   "publication_date": "2026-11-17",
   "date_source": "byline",
   "date_evidence": "Veröffentlichungsdatum 17.11.2026",
-  "key_claim": "Active strength reached about 190,600 at 31 October 2026, 6,400 above a year earlier, of which about 4,300 were fixed-term and career soldiers and about 2,100 Neuer Wehrdienst volunteers, above the 2026 corridor of 186,000 to 190,000; about 558,500 questionnaires had produced placements for more than 1,850 applicants and about 21% of men declared interest.",
+  "key_claim": "Active strength reached about 190,600 at 31 October 2026, 6,400 above a year earlier, of which about 4,300 were fixed-term and career soldiers and about 2,100 Neuer Wehrdienst volunteers, above the 2026 corridor of 186,000 to 190,000; about 558,500 questionnaires had produced placements for more than 1,850 applicants and about 21% of men declared interest; more than 2,080 18-year-old men who declared no interest had been screened.",
   "frame_summary": "The ministry presents October as proof that the voluntary model is on track and that conscription is foreseeably unnecessary if the trend continues.",
   "notes": "Monthly personnel release of the Federal Ministry of Defence. Translations: 'At 31.10.2026 about 190,600 active soldiers served'; 'about 6,400 above the same month last year'; 'about 4,300 more fixed-term and career soldiers'; 'about 2,100 more in the new military service'; 'about 558,500 questionnaires sent'; 'more than 1,850 applicants placed'; 'If we can continue this trend, we foreseeably need no additional compulsory elements and no conscription'; 'more than 2,080 18-year-old men screened who declared no interest'; 'about 21% of men declare interest'. Page fetched on 2026-12-02 by a research fetch agent; verbatim spans re-checked by an independent WebFetch pass the same day (FOUND-EXACT). Direct fetch from the run host and sandbox is blocked by egress policy, so re-run the host-side provenance check where the network is open.",
-  "verified_at": "2026-12-02T01:28:55Z"
+  "verified_at": "2026-12-02T10:28:41Z"
  },
  {
   "original_language": "de",
@@ -39,7 +39,7 @@
   "treat_directionally": false,
   "is_evergreen": false,
   "is_structural_anchor": false,
-  "claim_strength": "verbatim",
+  "claim_strength": "faithful_summary",
   "quote_provenance": "manually-verified",
   "date_age_band": "0-3m",
   "verbatim_quote": "ein „add-on“, sprich eine Ergänzung zu den umfangreichen Personalgewinnungsmaßnahmen",
@@ -57,7 +57,7 @@
   "key_claim": "At 30 September 2026 the year-on-year rise in strength split into about 700 more Neuer Wehrdienst volunteers and about 3,800 more fixed-term and career soldiers; the ministry calls the questionnaire-driven growth an add-on to its wider recruitment measures and set fines of up to 250 euro for non-response.",
   "frame_summary": "The ministry frames the new service as a supplement to conventional recruitment, not as the main engine of growth.",
   "notes": "Translations: 'This proportional growth is an add-on, i.e. a supplement to the extensive recruitment measures'; 'plus about 3,800 more fixed-term and career soldiers'; 'of which about 700 more in the new military service than voluntary conscripts a year earlier'. Page fetched on 2026-12-02 by a research fetch agent; verbatim spans re-checked by an independent WebFetch pass the same day (FOUND-EXACT). Direct fetch from the run host and sandbox is blocked by egress policy, so re-run the host-side provenance check where the network is open.",
-  "verified_at": "2026-12-02T01:29:02Z"
+  "verified_at": "2026-12-02T10:28:48Z"
  },
  {
   "original_language": "de",
@@ -65,7 +65,7 @@
   "treat_directionally": false,
   "is_evergreen": false,
   "is_structural_anchor": false,
-  "claim_strength": "verbatim",
+  "claim_strength": "faithful_summary",
   "quote_provenance": "manually-verified",
   "date_age_band": "0-3m",
   "verbatim_quote": "voraussichtlich im Sommer 2027 angestrebt",
@@ -84,7 +84,7 @@
   "key_claim": "In the second quarter of 2026, 86,560 readiness declarations led to 479 placements for 2026 service; 24 Musterung centres are to hold capacity to screen a full birth cohort of about 300,000, with the full organisation targeted for summer 2027.",
   "frame_summary": "The government's own answer shows a high-volume, low-yield questionnaire pipeline and screening capacity that is still being built.",
   "notes": "Federal government answer to Kleine Anfrage 21/7467 (Die Linke). Translations: 'The full Musterung organisation is expected to be in place by summer 2027'; 'In Q2 2026, 479 placements were made on the basis of readiness declarations'; 'The 24 Musterung centres are to hold capacity to screen all conscription-age men of a birth year (about 300,000)'. Page fetched on 2026-12-02 by a research fetch agent; verbatim spans re-checked by an independent WebFetch pass the same day (FOUND-EXACT). Direct fetch from the run host and sandbox is blocked by egress policy, so re-run the host-side provenance check where the network is open.",
-  "verified_at": "2026-12-02T01:29:09Z"
+  "verified_at": "2026-12-02T10:28:55Z"
  },
  {
   "original_language": "de",
@@ -92,7 +92,7 @@
   "treat_directionally": false,
   "is_evergreen": false,
   "is_structural_anchor": true,
-  "claim_strength": "verbatim",
+  "claim_strength": "faithful_summary",
   "quote_provenance": "manually-verified",
   "date_age_band": "3-6m",
   "verbatim_quote": "Offen bleibt, ob die personellen Ziele ohne Wehrpflicht zu realisieren sind.",
@@ -109,7 +109,7 @@
   "key_claim": "Heiko Biehl finds stable majority support for a service obligation but personal willingness to defend the country with a weapon of between 16% and just under 40%, and leaves open whether personnel targets can be met without conscription.",
   "frame_summary": "Argues that broad public support for defence does not settle whether the voluntary model can meet the Bundeswehr's personnel targets.",
   "notes": "Structural anchor in the 3-6 month band: the canonical academic framing of the voluntary-versus-compulsory question. Translations: 'It remains open whether the personnel targets can be realised without conscription'; 'between 16 and just under 40 percent affirm this'. Page fetched on 2026-12-02 by a research fetch agent; verbatim spans re-checked by an independent WebFetch pass the same day (FOUND-EXACT). Direct fetch from the run host and sandbox is blocked by egress policy, so re-run the host-side provenance check where the network is open.",
-  "verified_at": "2026-12-02T01:29:16Z"
+  "verified_at": "2026-12-02T10:29:02Z"
  },
  {
   "original_language": "de",
@@ -117,7 +117,7 @@
   "treat_directionally": false,
   "is_evergreen": false,
   "is_structural_anchor": false,
-  "claim_strength": "verbatim",
+  "claim_strength": "faithful_summary",
   "quote_provenance": "manually-verified",
   "date_age_band": "0-3m",
   "verbatim_quote": "190.000 bis 193.000 aktive Soldaten im Jahr 2027, 193.000 bis 198.000 im Jahr 2028, bis zu 270.000 im Jahr 2035.",
@@ -134,7 +134,7 @@
   "key_claim": "The statutory growth path rises to 190,000-193,000 active soldiers in 2027, 193,000-198,000 in 2028 and up to 270,000 in 2035; about one in five recruits leaves service early, according to FAZ reporting.",
   "frame_summary": "Argues the headline growth is a snapshot that hides attrition and the weak yield of the questionnaire.",
   "notes": "Opinion-led magazine piece by Reinhard Schlieker citing Paragraph 91 of the Soldatengesetz for the corridor path and the FAZ for attrition. Translations: '190,000 to 193,000 active soldiers in 2027, 193,000 to 198,000 in 2028, up to 270,000 in 2035'; 'Around twenty percent of recruits break off their service early'. Page fetched on 2026-12-02 by a research fetch agent; verbatim spans re-checked by an independent WebFetch pass the same day (FOUND-EXACT). Direct fetch from the run host and sandbox is blocked by egress policy, so re-run the host-side provenance check where the network is open.",
-  "verified_at": "2026-12-02T01:29:23Z"
+  "verified_at": "2026-12-02T10:29:09Z"
  },
  {
   "original_language": "de",
@@ -142,7 +142,7 @@
   "treat_directionally": false,
   "is_evergreen": false,
   "is_structural_anchor": false,
-  "claim_strength": "verbatim",
+  "claim_strength": "faithful_summary",
   "quote_provenance": "manually-verified",
   "date_age_band": "0-3m",
   "verbatim_quote": "Die Zahl der Bewerbungen stieg um 31 Prozent auf rund 64.500",
@@ -157,7 +157,7 @@
   "key_claim": "Applications to the Bundeswehr rose 31% to about 64,500 and new hires 20% to about 27,400.",
   "frame_summary": "Reports the October figures as evidence that the voluntary model is working and conscription is off the table if the trend holds.",
   "notes": "Metered paywall; metadata credits Reuters, body carries no byline. Translation: 'Applications rose 31 percent to around 64,500'. Page fetched on 2026-12-02 by a research fetch agent; verbatim spans re-checked by an independent WebFetch pass the same day (FOUND-EXACT). Direct fetch from the run host and sandbox is blocked by egress policy, so re-run the host-side provenance check where the network is open.",
-  "verified_at": "2026-12-02T01:29:30Z"
+  "verified_at": "2026-12-02T10:29:16Z"
  },
  {
   "original_language": "de",
@@ -165,7 +165,7 @@
   "treat_directionally": false,
   "is_evergreen": false,
   "is_structural_anchor": false,
-  "claim_strength": "verbatim",
+  "claim_strength": "faithful_summary",
   "quote_provenance": "manually-verified",
   "date_age_band": "0-3m",
   "verbatim_quote": "Wenn sich der Kurs fortsetzt, haben wir keine Aufwuchsprobleme.",
@@ -182,7 +182,7 @@
   "key_claim": "Defence Minister Pistorius says that if the course continues there are no growth problems; the Bundeswehr's build-up plan sets a target of at least 260,000 active soldiers by 2035.",
   "frame_summary": "Carries the minister's case that the voluntary path is sufficient and conscription unnecessary for now.",
   "notes": "AFP copy ('Quelle: AFP'). Translations: 'If the course continues, we have no build-up problems'; 'The Bundeswehr build-up plan sets a target of at least 260,000 active soldiers by 2035'. Page fetched on 2026-12-02 by a research fetch agent; verbatim spans re-checked by an independent WebFetch pass the same day (FOUND-EXACT). Direct fetch from the run host and sandbox is blocked by egress policy, so re-run the host-side provenance check where the network is open.",
-  "verified_at": "2026-12-02T01:29:37Z"
+  "verified_at": "2026-12-02T10:29:23Z"
  },
  {
   "original_language": "de",
@@ -190,7 +190,7 @@
   "treat_directionally": false,
   "is_evergreen": false,
   "is_structural_anchor": false,
-  "claim_strength": "verbatim",
+  "claim_strength": "faithful_summary",
   "quote_provenance": "manually-verified",
   "date_age_band": "0-3m",
   "verbatim_quote": "34 Prozent der Männer und immerhin 17 Prozent der Frauen ein mittleres bis sehr starkes Interesse",
@@ -207,6 +207,6 @@
   "key_claim": "The Bundeswehr social science centre's 2026 survey finds 34% of young men and 17% of young women without military experience show medium to very strong interest in the new voluntary service, and 59% social acceptance of the service.",
   "frame_summary": "Presents the survey as evidence that German society is ready to defend itself and that a large pool of potential volunteers exists.",
   "notes": "Specialist defence trade press reporting the ZMSBw study by Dr. Timo Graf (sample 2,232, April-May 2026). Byline Dr. Gerd Portugall. Translations: '34 percent of men and 17 percent of women show medium to very strong interest'; 'enjoys high social acceptance (59 percent)'. Page fetched on 2026-12-02 by a research fetch agent; verbatim spans re-checked by an independent WebFetch pass the same day (FOUND-EXACT). Direct fetch from the run host and sandbox is blocked by egress policy, so re-run the host-side provenance check where the network is open.",
-  "verified_at": "2026-12-02T01:29:44Z"
+  "verified_at": "2026-12-02T10:29:30Z"
  }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:40:32Z",
+  "generated": "2026-12-04T12:39:37Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {

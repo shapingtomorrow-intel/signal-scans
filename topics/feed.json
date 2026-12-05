@@ -1,125 +1,381 @@
 {
-  "generated": "2026-12-05T10:14:53Z",
+  "generated": "2026-12-05T10:25:05Z",
   "source": "https://decision-intel.shapingtomorrow.com/topics/feed.json",
   "topics": [
     {
-      "slug": "transport-logistics-supply-chains",
-      "name": "Transport, Logistics & Supply Chains",
-      "tagline": "How goods move: freight, fleets, ports and the networks behind every delivery.",
-      "description": "Freight and shipping markets, ports and their automation, aviation, rail, road haulage, warehousing and the last mile. The decarbonisation of movement: shipping's carbon price, sustainable aviation fuel mandates, electric and hydrogen fleets, autonomous trucks and delivery drones. And the design of the chains themselves: inventory models, nearshoring in practice, supplier networks, and the workforces that keep goods moving.",
-      "topic_landing_url": "https://decision-intel.shapingtomorrow.com/topics/transport-logistics-supply-chains/",
-      "topic_history_url": "https://decision-intel.shapingtomorrow.com/topics/transport-logistics-supply-chains/history/",
-      "latest_read": "Rival railroads are fighting the UP-NS merger while staking claims to run on the combined network if it is approved.",
+      "slug": "defence-security-resilience",
+      "name": "Defence, Security & Resilience",
+      "tagline": "Past financing. Into the supplier base.",
+      "description": "Rearmament has cleared the budget line; industrial absorption and critical-material dependencies in the supplier base are the live constraint. Grey-zone attack is now a daily operating condition, AI is on classified networks ahead of doctrine, and information operations have crossed into the corporate boundary. Where the binding question actually sits, for boards and operators of critical infrastructure.",
+      "topic_landing_url": "https://decision-intel.shapingtomorrow.com/topics/defence-security-resilience/",
+      "topic_history_url": "https://decision-intel.shapingtomorrow.com/topics/defence-security-resilience/history/",
+      "latest_read": "Missiles reach Poland and sabotage rises 16% as the US review slips",
       "latest_dates": {
-        "scan": "2026-12-04",
-        "tracker": "2026-11-12",
-        "di": "2026-10-12",
-        "cc": "2026-10-16"
+        "scan": "2026-12-02",
+        "tracker": "2026-12-04",
+        "di": "2026-11-04",
+        "cc": "2026-11-05"
       },
       "history": [
         {
           "date": "2026-12-04",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Rival Railroads Stake Claims to Run on the UP-NS Network Before the Board Rules",
-          "summary": "Rival railroads are fighting the UP-NS merger while staking claims to run on the combined network if it is approved.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-11-27",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Rotterdam Sheds a Fifth of Its Transshipment as North Europe's Quays Run Full",
-          "summary": "Quay space, not ship space, is now the binding constraint at North Europe's container gateways. Rotterdam shed 20% of its transshipment in nine months to protect hinterland cargo, yards at the main...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-11-20",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Europe's Diesel Carbon Price Starts Trading a Year Before Anyone Owes It",
-          "summary": "Europe's road diesel carbon price starts trading on 18 January 2027, a year before the 2028 obligation lands. Front-loaded EUA2 auctions, Germany's 55 to 65 euro bridge and Ireland's derogation...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-11-13",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "AI Hardware Becomes the Marginal Buyer of Transpacific Air Freight",
-          "summary": "AI data-centre hardware has become the marginal buyer of transpacific air freight, displacing consumer e-commerce.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-11-12",
           "kind": "tracker",
           "type": "Change Tracker",
-          "title": "Shipping rates fall as the Suez route reopens, while land costs stay high",
-          "summary": "Second Change Tracker on Transport, Logistics & Supply Chains. Ten signals: 4 Accelerating (Suez rebuild releases capacity, orderbook hits the water, US truckload repricing on supply, CORSIA's credit squeeze), 6 Stable and none Fading.",
+          "title": "Missiles reach Poland and sabotage rises 16% as the US review slips",
+          "summary": "Seventh cycle. A Russian Kh-101 cruise missile was among objects that crossed into Poland, NATO jets twice failed to shoot down a drone over Lithuania, and the IISS counts a 16% rise in sabotage on European infrastructure.",
           "posture": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Germany Meets Its 2026 Troop Corridor Through Career Soldiers, Not the Questionnaire Built to Fill It",
+          "summary": "Germany is meeting its legal troop corridor through career soldiers, not the new service questionnaire. About 6,400 more soldiers in a year against a path to at least 260,000 by 2035 puts...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-11-25",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Canada's Defence Bank Signs With a Fifth of Its Capital and No Other G7 Shareholder",
+          "summary": "The allies' new defence bank signs with about a fifth of its paid-in capital and no G7 shareholder except Canada.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-11-18",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Europe's Counter-Drone Money Rose Sixfold, but Most Programmes Deliver After 2030",
+          "summary": "Europe's counter-drone money rose sixfold in a year, but only about a third of programmes are expected to deliver by 2030.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-11-11",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Europe's Second SAFE Round Needs a Partner Country but Sets No Minimum Share for It",
+          "summary": "Europe's second SAFE round needs a partner country for every new loan but sets no minimum share for it. With €21.3 billion reopened and no power to require Ukrainian content, the money is likely to...",
+          "posture": "Prepare"
         },
         {
           "date": "2026-11-06",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Germany Raises Track Prices in the Middle of Europe's Rail Freight Decline",
-          "summary": "Europe is raising the price of rail freight in the middle of a four-year decline. German track access charges rise around 12% for freight in 2027 with steeper 2028 steps while the EU remedies apply...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-10-30",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "US Truckload Pricing Turns Supply-Led Before the 2027 Bid Season",
-          "summary": "US truckload pricing has turned supply-led: rates net of fuel are repricing while freight barely grows. The capacity response is limited and licensing enforcement is shrinking the driver pool, with...",
-          "posture": "Decide"
-        },
-        {
-          "date": "2026-10-23",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Shipowners Lock the 2030s Fleet Into LNG Before the IMO Prices Carbon",
-          "summary": "Shipowners are locking the 2030s fleet into LNG before the IMO’s December carbon vote. September’s alternative-fuel orders hit a two-year high with 48 of 69 ships LNG-capable, zero-emission-capable...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-10-16",
-          "kind": "cross_cutter",
-          "type": "Action Triggers",
-          "title": "War-Risk Insurers Will Decide Gulf Shipping While Suez Freight Rates Keep Falling",
-          "summary": "Over this cycle, the price of moving goods split by route. A week ago the central question was how fast the war premium would leave container rates.",
-          "posture": ""
-        },
-        {
-          "date": "2026-10-16",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "IKEA Buys a Driverless Lane While the Federal Rulebook Arrives by Exemption",
-          "summary": "Driverless freight crossed from pilots to sold, scheduled service in the ten weeks to mid-October 2026. FMCSA's five-year beacon exemption opened driverless operation to any Level 4 carrier on...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-10-15",
           "kind": "tracker",
           "type": "Change Tracker",
-          "title": "Hormuz strikes reprice shipping as the orderbook hits the water",
-          "summary": "Inaugural Change Tracker on Transport, Logistics & Supply Chains. Ten signals: 4 Accelerating (Hormuz attacks reprice Gulf shipping, orderbook hits the water, shipping's carbon price December vote...",
+          "title": "Eastern flank attacks reach 17 in a month as the US posture options fall due",
+          "summary": "Sixth cycle. CEPA counts at least 17 attacks on NATO frontline states and Moldova in a month, and NATO jets were scrambled over northern Lithuania on 18 October.",
           "posture": ""
         },
         {
-          "date": "2026-10-12",
+          "date": "2026-11-05",
+          "kind": "cross_cutter",
+          "type": "Action Triggers",
+          "title": "Rearmament Will Leave Companies Paying for Sabotage, Call-Ups and Shelters in 2027",
+          "summary": "Governments are claiming workers, plants, ships and basements for defence while leaving the cost with their owners, and a court has let insurers treat unattributed sabotage as war.",
+          "posture": ""
+        },
+        {
+          "date": "2026-11-04",
           "kind": "brief",
           "type": "Decision Intelligence",
-          "title": "Cheap Freight Is Back. With a Catch",
-          "summary": "Ocean freight is heading into a buyer's market. Since May, 140 container ships have switched back from the Cape of Good Hope to the Suez Canal (gCaptain, Oct 2026), and BIMCO, the shipowners'...",
+          "title": "Europe Will Have to Defend Itself With Tools It Doesn't Control",
+          "summary": "Europe is being asked to defend itself with tools it does not control. The Pentagon is weighing withdrawing 25,000 troops or more from Europe, and as many as 40,000 (Anadolu, via The Express...",
           "posture": ""
         },
         {
-          "date": "2026-10-09",
+          "date": "2026-11-04",
           "kind": "scan",
           "type": "Signal Scan",
-          "title": "Carriers Dismantle the War Premium They Ask Shippers to Lock In for 2027",
-          "summary": "Container lines are unwinding the war premium while asking shippers to lock it into 2027 contracts. Since May 2026 over 2m TEU has switched back to Suez, and BIMCO forecasts 9% fleet growth for...",
-          "posture": "Decide"
+          "title": "A War Exclusion Now Reaches Sabotage Nobody Has Attributed, and Operators May Carry the Loss",
+          "summary": "A court applied a war exclusion to unattributed sabotage, so state-linked attack losses on infrastructure may stay with operators.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-10-28",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "EU Defence Fiscal Cover Follows the Contract Date, So Orders May Bunch Before End-2028",
+          "summary": "The EU defence fiscal waiver ends on a contract date, not a delivery date. Orders signed by the end of 2028 keep fiscal cover for deliveries after it, so ministries have reason to sign early...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-10-21",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The Faster EU Defence Transfer Licence Needs a Certificate, and No Date Is Set to Issue Them",
+          "summary": "The faster EU defence transfer licence needs a certificate, and the new law sets no date for issuing them.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-10-14",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "UK Defence Funding Goes Flat at 2.7% of GDP While the Date for 3% Waits on 2027",
+          "summary": "UK defence funding goes flat at 2.7% of GDP from 2027/28, and the date for 3% waits on a 2027 spending review. The Treasury has still to identify £4.7 billion, and reports of an October 2027 review...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-10-07",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Europe Counts Shelter Capacity by Designating Basements and Car Parks, Not by Building Shelters",
+          "summary": "Europe is counting shelter capacity by designating existing basements and car parks, not by building shelters. Poland's 64% coverage and Germany's mapping plan leave upkeep costs and owner duties...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-10-02",
+          "kind": "tracker",
+          "type": "Change Tracker",
+          "title": "EU defence money becomes named projects while the posture review scores allies",
+          "summary": "Fifth cycle. The Council identified the first five European Defence Projects of Common Interest on 28 September, now eligible for EDIP funding, and the Commission approved five exceptions to the Ukraine loan's procurement rules so Ukraine's own drones can be bought.",
+          "posture": ""
+        },
+        {
+          "date": "2026-09-30",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The US Pays Retainers on 60 Ships While NATO Still Assumes Commercial Shipping Will Turn Up",
+          "summary": "NATO's reinforcement plan assumes commercial ships and crews will be available, while the US pays retainers on 60 ships.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-09-23",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Germany's Reserve Bill Ends the Employer Veto and Books No Cost to Business",
+          "summary": "Germany's reserve bill moves the cost of mobilisation onto employers while booking no cost to business. The Reserve Strengthening Act ends employer consent to call-ups from early 2027, its impact...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-09-16",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Guarding Europe's New Arms Plants Has Been Left to the Firms That Own Them",
+          "summary": "Guarding Europe's new drone and munitions plants has been left to the firms that own them. After the August and September arson cases, Poland promised patrols and recommendations, Denmark's PET told...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-09-09",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The Waiver Becomes a Plan: Defence Sourcing Turns on Funded Qualification from January 2027",
+          "summary": "Non-availability stops being a defence for US contractors on 1 January 2027. Executive Order 14415 replaces the waiver with a funded second-source qualification plan and an indentured bill of...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-09-04",
+          "kind": "tracker",
+          "type": "Change Tracker",
+          "title": "Incursions multiply on the eastern flank; Washington sends allies a questionnaire",
+          "summary": "Fourth cycle. Russian drones breached Romanian airspace more often in the first eight months of 2026 than in the previous four years combined, with four shot down by 17 August, and the North Atlantic Council met on 12 August on the violations.",
+          "posture": ""
+        },
+        {
+          "date": "2026-09-02",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Deniable Sabotage Falls Between the War Clause and the Terrorism Pool",
+          "summary": "Deniable state-linked sabotage of European infrastructure now falls between the war clause and the terrorism pool, uninsured by default.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-08-28",
+          "kind": "cross_cutter",
+          "type": "Action Triggers",
+          "title": "Rearmament Will Be Built by Claiming Civilian Workers, Factories and Hospitals",
+          "summary": "Money stopped being the accelerant. The binding gates moved above the factory, into who may be recruited, who may build, who owns the repair data and which hospital takes the wounded.",
+          "posture": ""
+        },
+        {
+          "date": "2026-08-27",
+          "kind": "brief",
+          "type": "Decision Intelligence",
+          "title": "You Don't Have to Be in Defence to Be Caught by It",
+          "summary": "Most organisations still read defence news as somebody else's business. This edition's reading is that the security build-out now reaches them through inputs and rules rather than budgets.",
+          "posture": ""
+        },
+        {
+          "date": "2026-08-26",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The Missing Ledger: NATO's 1.5% Tier Goes Unmeasured While Its Perimeter Widens",
+          "summary": "Nearly a third of NATO's 5% pledge sits in a tier nobody measures. The 1.5% defence-related category has no agreed definition or NATO reporting, and the EU's parallel fiscal flexibility for defence...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-08-19",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "One Thousand a Day: The Casualty Plan That Lands on Civilian Hospitals",
+          "summary": "Europe's casualty plan is being written into civilian hospital law. Germany's Gesundheitssicherstellungsgesetz, due in draft in September 2026, would distribute up to a thousand wounded a day...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-08-12",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Booking the Range: Test Access Now Sets the Pace of Defence Delivery",
+          "summary": "Access to test slots and qualification approvals now sets the pace of defence delivery, not capital. Booking a US Army range had been taking companies up to 18 months, and Europe is attacking the...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-08-07",
+          "kind": "tracker",
+          "type": "Change Tracker",
+          "title": "Counter-drone billions land at Ankara as the spending curve flattens",
+          "summary": "Third cycle. NATO's Ankara summit attached more than 40 billion dollars to counter-drone capability over five years plus a marketplace of tested systems, and the Commission proposed five European Defence Projects of Common Interest with 325 million euro allocated.",
+          "posture": ""
+        },
+        {
+          "date": "2026-08-05",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The €190 Billion Shortlist: Brussels Starts Picking Europe’s Defence Programmes",
+          "summary": "The EU has begun designating defence capabilities as 'projects of common interest', importing its infrastructure playbook into military planning.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-07-29",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The Repair Manual Is the Asset: Defence Data Rights Flip to a Government Default",
+          "summary": "Who owns the repair data is becoming the binding constraint on defence readiness, not how much is spent. The FY27 Senate NDAA would make government-purpose rights the default for technical data and...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-07-22",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Silence Means Yes: The EU Suspends Its Precautionary Default for Defence",
+          "summary": "The EU has inverted its permitting default for defence: a project application not decided on deadline is now tacitly approved.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-07-15",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The Authority Gap: Europe's Counter-Drone Defence Hinges on Who May Fire Over Domestic Airspace",
+          "summary": "Beneath the 'drone wall' consensus that Europe's drone problem is one of hardware and spending, the binding constraint is engagement authority: the nationally-set legal question of who may lawfully...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-07-08",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Manpower Before Materiel: Europe's Rearmament Runs Into the Soldier It Cannot Recruit",
+          "summary": "Beneath the consensus that European rearmament is a solved spending problem, the binding constraint has shifted from money to trained people: recruitment and retention are failing (Germany drew...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-07-03",
+          "kind": "cross_cutter",
+          "type": "Action Triggers",
+          "title": "Europe's Defence Money Will Outrun the Factories, Materials and People to Spend It",
+          "summary": "Money is no longer the binding constraint on European defence; supplier absorption is, and the unlock is the credibility of the demand signal.",
+          "posture": ""
+        },
+        {
+          "date": "2026-07-03",
+          "kind": "tracker",
+          "type": "Change Tracker",
+          "title": "Drones and capital accelerate; Washington's guarantee thins further",
+          "summary": "Edition 2. Counter-drone defence and record private capital lead the accelerators; Ukrainian production scaling into Europe becomes a tracked signal; the US guarantee thins further with a six-month...",
+          "posture": ""
+        },
+        {
+          "date": "2026-07-02",
+          "kind": "brief",
+          "type": "Decision Intelligence",
+          "title": "Defence Meets Industrial Reality",
+          "summary": "The May briefing called the 1.5% security band the cycle's commercial spine. Six weeks on, the spending has cleared, but the supplier base, mid-tier components, procurement law and skilled-welder pool to absorb it have not.",
+          "posture": ""
+        },
+        {
+          "date": "2026-07-01",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The Backup Nobody Owns: How GPS Jamming Is Making Timing Resilience a Civil-Infrastructure Duty",
+          "summary": "Persistent GNSS jamming and spoofing are converting positioning-navigation-timing resilience from a military and aviation-safety concern into a budgeted civil critical-infrastructure obligation, as...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-06-24",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The Warm-Base Turn: How the West Pays Industry to Hold Capacity It May Never Fire",
+          "summary": "Western defence procurement is shifting from buying end-items to buying standing, surge-ready capacity through multiyear demand guarantees, framework agreements, demand aggregation and state credit...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-06-17",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Flipping the Cost Curve: Europe's Quiet Pivot to Attritable Counter-Drone Air Defence",
+          "summary": "Beneath Europe's rearmament-and-3.5%-GDP narrative, the binding 2026 constraint is air defence's cost-exchange ratio, and EU money, NATO procurement mechanics and battlefield doctrine are buying...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-06-10",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Mass Without Movement: How 'Military Schengen' Is Reclassifying Civilian Transport as Dual-Use Defence Infrastructure",
+          "summary": "Beneath the headline of European rearmament, the binding constraint on deterrence has shifted from spending to movement; through 2026 the EU's Military Mobility Regulation is converting civilian...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-06-05",
+          "kind": "tracker",
+          "type": "Change Tracker",
+          "title": "Europe's rearmament accelerates as the US security guarantee fades",
+          "summary": "Inaugural Change Tracker on Defence, Security and Resilience. Eight signals: 6 Accelerating (NATO 5% target and European rearmament, EU defence-industrial programme EDIP/SAFE, counter-drone defence...",
+          "posture": ""
+        },
+        {
+          "date": "2026-06-03",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Upstream of the Shell: The Energetics Chokepoint Beneath Europe's Rearmament",
+          "summary": "The binding constraint on European rearmament has migrated upstream from budgets to energetic-materials feedstock.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-05-27",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Re-Rated: How EU Sustainable-Finance Rules Quietly Switched Defence from Excluded to Eligible",
+          "summary": "Beneath the ReArm Europe fiscal escalation narrative, the EU's sustainable-finance rulebook has been re-engineered to admit defence as SDG-16-aligned: the 30 December 2025 Commission Notice plus...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-05-20",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The Resilience Mandate: How Europe Is Making Whole-of-Society Security a Binding Private-Sector Duty",
+          "summary": "Beneath headline rearmament, European security is being institutionalised as a binding, distributed obligation on companies, critical-infrastructure operators and households; 2026 is the year...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-05-19",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "The Vulnerability Triage Era",
+          "summary": "Beneath the AI-cyber arms-race narrative, NIST's 15 April 2026 retreat to risk-based NVD triage, ENISA's elevation to CVE Root, and AI-scale vulnerability discovery are simultaneously fragmenting...",
+          "posture": ""
+        },
+        {
+          "date": "2026-05-16",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Drones as First Responders",
+          "summary": "The operational reset of American policing is happening through commercial drone vendors, not the police-reform or AI-accountability debate.",
+          "posture": ""
+        },
+        {
+          "date": "2026-05-13",
+          "kind": "brief",
+          "type": "Decision Intelligence",
+          "title": "Hard Power, Soft Frontiers",
+          "summary": "Defence has stopped being a sector. The boundary between hard military capability, civil resilience, critical-infrastructure protection, supply-chain security and information integrity has dissolved...",
+          "posture": ""
         }
       ]
     },
@@ -130,14 +386,22 @@
       "description": "Political risk and the fracturing of the world economy. Elections and policy reversals, unstable governments, coups and civil unrest, sanctions, expropriation and resource nationalism, and the erosion of the rule of law that contracts depend on. Alongside it, decoupling, industrial-policy capital, middle-power hedging and supply chains as statecraft: critical minerals, export controls, chokepoints and friendshoring. Strategy across more than one operating environment, simultaneously.",
       "topic_landing_url": "https://decision-intel.shapingtomorrow.com/topics/geopolitics-economic-fragmentation/",
       "topic_history_url": "https://decision-intel.shapingtomorrow.com/topics/geopolitics-economic-fragmentation/history/",
-      "latest_read": "US tariff deal rates are becoming ceilings that USTR can lift on a finding that partners fell short. The 25 November Section 301 proposals pair most deal rates with a higher alternative of up to...",
+      "latest_read": "Hormuz attacks ease but persist as France stalls and US tariffs widen",
       "latest_dates": {
         "scan": "2026-12-02",
-        "tracker": "2026-11-06",
+        "tracker": "2026-12-04",
         "di": "2026-12-02",
         "cc": "2026-12-03"
       },
       "history": [
+        {
+          "date": "2026-12-04",
+          "kind": "tracker",
+          "type": "Change Tracker",
+          "title": "Hormuz attacks ease but persist as France stalls and US tariffs widen",
+          "summary": "Seventh cycle. The IMO confirmed 24 Hormuz incidents in November after 34 in October, with at least 25 seafarers killed, and France's National Assembly unanimously rejected the 2027 revenue bill.",
+          "posture": ""
+        },
         {
           "date": "2026-12-03",
           "kind": "cross_cutter",
@@ -497,6 +761,127 @@
           "title": "The Institutional Ratchet",
           "summary": "Across Europe the consensus tracks the far right through elections: including Hungary's April 2026 reversal: but its materially decisive effect is shifting into the institutional layer, where...",
           "posture": ""
+        }
+      ]
+    },
+    {
+      "slug": "transport-logistics-supply-chains",
+      "name": "Transport, Logistics & Supply Chains",
+      "tagline": "How goods move: freight, fleets, ports and the networks behind every delivery.",
+      "description": "Freight and shipping markets, ports and their automation, aviation, rail, road haulage, warehousing and the last mile. The decarbonisation of movement: shipping's carbon price, sustainable aviation fuel mandates, electric and hydrogen fleets, autonomous trucks and delivery drones. And the design of the chains themselves: inventory models, nearshoring in practice, supplier networks, and the workforces that keep goods moving.",
+      "topic_landing_url": "https://decision-intel.shapingtomorrow.com/topics/transport-logistics-supply-chains/",
+      "topic_history_url": "https://decision-intel.shapingtomorrow.com/topics/transport-logistics-supply-chains/history/",
+      "latest_read": "Rival railroads are fighting the UP-NS merger while staking claims to run on the combined network if it is approved.",
+      "latest_dates": {
+        "scan": "2026-12-04",
+        "tracker": "2026-11-12",
+        "di": "2026-10-12",
+        "cc": "2026-10-16"
+      },
+      "history": [
+        {
+          "date": "2026-12-04",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Rival Railroads Stake Claims to Run on the UP-NS Network Before the Board Rules",
+          "summary": "Rival railroads are fighting the UP-NS merger while staking claims to run on the combined network if it is approved.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-11-27",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Rotterdam Sheds a Fifth of Its Transshipment as North Europe's Quays Run Full",
+          "summary": "Quay space, not ship space, is now the binding constraint at North Europe's container gateways. Rotterdam shed 20% of its transshipment in nine months to protect hinterland cargo, yards at the main...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-11-20",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Europe's Diesel Carbon Price Starts Trading a Year Before Anyone Owes It",
+          "summary": "Europe's road diesel carbon price starts trading on 18 January 2027, a year before the 2028 obligation lands. Front-loaded EUA2 auctions, Germany's 55 to 65 euro bridge and Ireland's derogation...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-11-13",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "AI Hardware Becomes the Marginal Buyer of Transpacific Air Freight",
+          "summary": "AI data-centre hardware has become the marginal buyer of transpacific air freight, displacing consumer e-commerce.",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-11-12",
+          "kind": "tracker",
+          "type": "Change Tracker",
+          "title": "Shipping rates fall as the Suez route reopens, while land costs stay high",
+          "summary": "Second Change Tracker on Transport, Logistics & Supply Chains. Ten signals: 4 Accelerating (Suez rebuild releases capacity, orderbook hits the water, US truckload repricing on supply, CORSIA's credit squeeze), 6 Stable and none Fading.",
+          "posture": ""
+        },
+        {
+          "date": "2026-11-06",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Germany Raises Track Prices in the Middle of Europe's Rail Freight Decline",
+          "summary": "Europe is raising the price of rail freight in the middle of a four-year decline. German track access charges rise around 12% for freight in 2027 with steeper 2028 steps while the EU remedies apply...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-10-30",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "US Truckload Pricing Turns Supply-Led Before the 2027 Bid Season",
+          "summary": "US truckload pricing has turned supply-led: rates net of fuel are repricing while freight barely grows. The capacity response is limited and licensing enforcement is shrinking the driver pool, with...",
+          "posture": "Decide"
+        },
+        {
+          "date": "2026-10-23",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Shipowners Lock the 2030s Fleet Into LNG Before the IMO Prices Carbon",
+          "summary": "Shipowners are locking the 2030s fleet into LNG before the IMO’s December carbon vote. September’s alternative-fuel orders hit a two-year high with 48 of 69 ships LNG-capable, zero-emission-capable...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-10-16",
+          "kind": "cross_cutter",
+          "type": "Action Triggers",
+          "title": "War-Risk Insurers Will Decide Gulf Shipping While Suez Freight Rates Keep Falling",
+          "summary": "Over this cycle, the price of moving goods split by route. A week ago the central question was how fast the war premium would leave container rates.",
+          "posture": ""
+        },
+        {
+          "date": "2026-10-16",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "IKEA Buys a Driverless Lane While the Federal Rulebook Arrives by Exemption",
+          "summary": "Driverless freight crossed from pilots to sold, scheduled service in the ten weeks to mid-October 2026. FMCSA's five-year beacon exemption opened driverless operation to any Level 4 carrier on...",
+          "posture": "Prepare"
+        },
+        {
+          "date": "2026-10-15",
+          "kind": "tracker",
+          "type": "Change Tracker",
+          "title": "Hormuz strikes reprice shipping as the orderbook hits the water",
+          "summary": "Inaugural Change Tracker on Transport, Logistics & Supply Chains. Ten signals: 4 Accelerating (Hormuz attacks reprice Gulf shipping, orderbook hits the water, shipping's carbon price December vote...",
+          "posture": ""
+        },
+        {
+          "date": "2026-10-12",
+          "kind": "brief",
+          "type": "Decision Intelligence",
+          "title": "Cheap Freight Is Back. With a Catch",
+          "summary": "Ocean freight is heading into a buyer's market. Since May, 140 container ships have switched back from the Cape of Good Hope to the Suez Canal (gCaptain, Oct 2026), and BIMCO, the shipowners'...",
+          "posture": ""
+        },
+        {
+          "date": "2026-10-09",
+          "kind": "scan",
+          "type": "Signal Scan",
+          "title": "Carriers Dismantle the War Premium They Ask Shippers to Lock In for 2027",
+          "summary": "Container lines are unwinding the war premium while asking shippers to lock it into 2027 contracts. Since May 2026 over 2m TEU has switched back to Suez, and BIMCO forecasts 9% fleet growth for...",
+          "posture": "Decide"
         }
       ]
     },
@@ -1250,375 +1635,6 @@
           "type": "Signal Scan",
           "title": "The Broken Rung",
           "summary": "The disruption to white-collar work is landing first on graduate and junior roles, compressing the apprenticeship ladder that built mobility and converting inequality into a locked-in cohort effect...",
-          "posture": ""
-        }
-      ]
-    },
-    {
-      "slug": "defence-security-resilience",
-      "name": "Defence, Security & Resilience",
-      "tagline": "Past financing. Into the supplier base.",
-      "description": "Rearmament has cleared the budget line; industrial absorption and critical-material dependencies in the supplier base are the live constraint. Grey-zone attack is now a daily operating condition, AI is on classified networks ahead of doctrine, and information operations have crossed into the corporate boundary. Where the binding question actually sits, for boards and operators of critical infrastructure.",
-      "topic_landing_url": "https://decision-intel.shapingtomorrow.com/topics/defence-security-resilience/",
-      "topic_history_url": "https://decision-intel.shapingtomorrow.com/topics/defence-security-resilience/history/",
-      "latest_read": "Germany is meeting its legal troop corridor through career soldiers, not the new service questionnaire. About 6,400 more soldiers in a year against a path to at least 260,000 by 2035 puts...",
-      "latest_dates": {
-        "scan": "2026-12-02",
-        "tracker": "2026-11-06",
-        "di": "2026-11-04",
-        "cc": "2026-11-05"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Germany Meets Its 2026 Troop Corridor Through Career Soldiers, Not the Questionnaire Built to Fill It",
-          "summary": "Germany is meeting its legal troop corridor through career soldiers, not the new service questionnaire. About 6,400 more soldiers in a year against a path to at least 260,000 by 2035 puts...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-11-25",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Canada's Defence Bank Signs With a Fifth of Its Capital and No Other G7 Shareholder",
-          "summary": "The allies' new defence bank signs with about a fifth of its paid-in capital and no G7 shareholder except Canada.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-11-18",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Europe's Counter-Drone Money Rose Sixfold, but Most Programmes Deliver After 2030",
-          "summary": "Europe's counter-drone money rose sixfold in a year, but only about a third of programmes are expected to deliver by 2030.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-11-11",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Europe's Second SAFE Round Needs a Partner Country but Sets No Minimum Share for It",
-          "summary": "Europe's second SAFE round needs a partner country for every new loan but sets no minimum share for it. With €21.3 billion reopened and no power to require Ukrainian content, the money is likely to...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-11-06",
-          "kind": "tracker",
-          "type": "Change Tracker",
-          "title": "Eastern flank attacks reach 17 in a month as the US posture options fall due",
-          "summary": "Sixth cycle. CEPA counts at least 17 attacks on NATO frontline states and Moldova in a month, and NATO jets were scrambled over northern Lithuania on 18 October.",
-          "posture": ""
-        },
-        {
-          "date": "2026-11-05",
-          "kind": "cross_cutter",
-          "type": "Action Triggers",
-          "title": "Rearmament Will Leave Companies Paying for Sabotage, Call-Ups and Shelters in 2027",
-          "summary": "Governments are claiming workers, plants, ships and basements for defence while leaving the cost with their owners, and a court has let insurers treat unattributed sabotage as war.",
-          "posture": ""
-        },
-        {
-          "date": "2026-11-04",
-          "kind": "brief",
-          "type": "Decision Intelligence",
-          "title": "Europe Will Have to Defend Itself With Tools It Doesn't Control",
-          "summary": "Europe is being asked to defend itself with tools it does not control. The Pentagon is weighing withdrawing 25,000 troops or more from Europe, and as many as 40,000 (Anadolu, via The Express...",
-          "posture": ""
-        },
-        {
-          "date": "2026-11-04",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "A War Exclusion Now Reaches Sabotage Nobody Has Attributed, and Operators May Carry the Loss",
-          "summary": "A court applied a war exclusion to unattributed sabotage, so state-linked attack losses on infrastructure may stay with operators.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-10-28",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "EU Defence Fiscal Cover Follows the Contract Date, So Orders May Bunch Before End-2028",
-          "summary": "The EU defence fiscal waiver ends on a contract date, not a delivery date. Orders signed by the end of 2028 keep fiscal cover for deliveries after it, so ministries have reason to sign early...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-10-21",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The Faster EU Defence Transfer Licence Needs a Certificate, and No Date Is Set to Issue Them",
-          "summary": "The faster EU defence transfer licence needs a certificate, and the new law sets no date for issuing them.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-10-14",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "UK Defence Funding Goes Flat at 2.7% of GDP While the Date for 3% Waits on 2027",
-          "summary": "UK defence funding goes flat at 2.7% of GDP from 2027/28, and the date for 3% waits on a 2027 spending review. The Treasury has still to identify £4.7 billion, and reports of an October 2027 review...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-10-07",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Europe Counts Shelter Capacity by Designating Basements and Car Parks, Not by Building Shelters",
-          "summary": "Europe is counting shelter capacity by designating existing basements and car parks, not by building shelters. Poland's 64% coverage and Germany's mapping plan leave upkeep costs and owner duties...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-10-02",
-          "kind": "tracker",
-          "type": "Change Tracker",
-          "title": "EU defence money becomes named projects while the posture review scores allies",
-          "summary": "Fifth cycle. The Council identified the first five European Defence Projects of Common Interest on 28 September, now eligible for EDIP funding, and the Commission approved five exceptions to the Ukraine loan's procurement rules so Ukraine's own drones can be bought.",
-          "posture": ""
-        },
-        {
-          "date": "2026-09-30",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The US Pays Retainers on 60 Ships While NATO Still Assumes Commercial Shipping Will Turn Up",
-          "summary": "NATO's reinforcement plan assumes commercial ships and crews will be available, while the US pays retainers on 60 ships.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-09-23",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Germany's Reserve Bill Ends the Employer Veto and Books No Cost to Business",
-          "summary": "Germany's reserve bill moves the cost of mobilisation onto employers while booking no cost to business. The Reserve Strengthening Act ends employer consent to call-ups from early 2027, its impact...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-09-16",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Guarding Europe's New Arms Plants Has Been Left to the Firms That Own Them",
-          "summary": "Guarding Europe's new drone and munitions plants has been left to the firms that own them. After the August and September arson cases, Poland promised patrols and recommendations, Denmark's PET told...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-09-09",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The Waiver Becomes a Plan: Defence Sourcing Turns on Funded Qualification from January 2027",
-          "summary": "Non-availability stops being a defence for US contractors on 1 January 2027. Executive Order 14415 replaces the waiver with a funded second-source qualification plan and an indentured bill of...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-09-04",
-          "kind": "tracker",
-          "type": "Change Tracker",
-          "title": "Incursions multiply on the eastern flank; Washington sends allies a questionnaire",
-          "summary": "Fourth cycle. Russian drones breached Romanian airspace more often in the first eight months of 2026 than in the previous four years combined, with four shot down by 17 August, and the North Atlantic Council met on 12 August on the violations.",
-          "posture": ""
-        },
-        {
-          "date": "2026-09-02",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Deniable Sabotage Falls Between the War Clause and the Terrorism Pool",
-          "summary": "Deniable state-linked sabotage of European infrastructure now falls between the war clause and the terrorism pool, uninsured by default.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-08-28",
-          "kind": "cross_cutter",
-          "type": "Action Triggers",
-          "title": "Rearmament Will Be Built by Claiming Civilian Workers, Factories and Hospitals",
-          "summary": "Money stopped being the accelerant. The binding gates moved above the factory, into who may be recruited, who may build, who owns the repair data and which hospital takes the wounded.",
-          "posture": ""
-        },
-        {
-          "date": "2026-08-27",
-          "kind": "brief",
-          "type": "Decision Intelligence",
-          "title": "You Don't Have to Be in Defence to Be Caught by It",
-          "summary": "Most organisations still read defence news as somebody else's business. This edition's reading is that the security build-out now reaches them through inputs and rules rather than budgets.",
-          "posture": ""
-        },
-        {
-          "date": "2026-08-26",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The Missing Ledger: NATO's 1.5% Tier Goes Unmeasured While Its Perimeter Widens",
-          "summary": "Nearly a third of NATO's 5% pledge sits in a tier nobody measures. The 1.5% defence-related category has no agreed definition or NATO reporting, and the EU's parallel fiscal flexibility for defence...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-08-19",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "One Thousand a Day: The Casualty Plan That Lands on Civilian Hospitals",
-          "summary": "Europe's casualty plan is being written into civilian hospital law. Germany's Gesundheitssicherstellungsgesetz, due in draft in September 2026, would distribute up to a thousand wounded a day...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-08-12",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Booking the Range: Test Access Now Sets the Pace of Defence Delivery",
-          "summary": "Access to test slots and qualification approvals now sets the pace of defence delivery, not capital. Booking a US Army range had been taking companies up to 18 months, and Europe is attacking the...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-08-07",
-          "kind": "tracker",
-          "type": "Change Tracker",
-          "title": "Counter-drone billions land at Ankara as the spending curve flattens",
-          "summary": "Third cycle. NATO's Ankara summit attached more than 40 billion dollars to counter-drone capability over five years plus a marketplace of tested systems, and the Commission proposed five European Defence Projects of Common Interest with 325 million euro allocated.",
-          "posture": ""
-        },
-        {
-          "date": "2026-08-05",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The €190 Billion Shortlist: Brussels Starts Picking Europe’s Defence Programmes",
-          "summary": "The EU has begun designating defence capabilities as 'projects of common interest', importing its infrastructure playbook into military planning.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-07-29",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The Repair Manual Is the Asset: Defence Data Rights Flip to a Government Default",
-          "summary": "Who owns the repair data is becoming the binding constraint on defence readiness, not how much is spent. The FY27 Senate NDAA would make government-purpose rights the default for technical data and...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-07-22",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Silence Means Yes: The EU Suspends Its Precautionary Default for Defence",
-          "summary": "The EU has inverted its permitting default for defence: a project application not decided on deadline is now tacitly approved.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-07-15",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The Authority Gap: Europe's Counter-Drone Defence Hinges on Who May Fire Over Domestic Airspace",
-          "summary": "Beneath the 'drone wall' consensus that Europe's drone problem is one of hardware and spending, the binding constraint is engagement authority: the nationally-set legal question of who may lawfully...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-07-08",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Manpower Before Materiel: Europe's Rearmament Runs Into the Soldier It Cannot Recruit",
-          "summary": "Beneath the consensus that European rearmament is a solved spending problem, the binding constraint has shifted from money to trained people: recruitment and retention are failing (Germany drew...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-07-03",
-          "kind": "cross_cutter",
-          "type": "Action Triggers",
-          "title": "Europe's Defence Money Will Outrun the Factories, Materials and People to Spend It",
-          "summary": "Money is no longer the binding constraint on European defence; supplier absorption is, and the unlock is the credibility of the demand signal.",
-          "posture": ""
-        },
-        {
-          "date": "2026-07-03",
-          "kind": "tracker",
-          "type": "Change Tracker",
-          "title": "Drones and capital accelerate; Washington's guarantee thins further",
-          "summary": "Edition 2. Counter-drone defence and record private capital lead the accelerators; Ukrainian production scaling into Europe becomes a tracked signal; the US guarantee thins further with a six-month...",
-          "posture": ""
-        },
-        {
-          "date": "2026-07-02",
-          "kind": "brief",
-          "type": "Decision Intelligence",
-          "title": "Defence Meets Industrial Reality",
-          "summary": "The May briefing called the 1.5% security band the cycle's commercial spine. Six weeks on, the spending has cleared, but the supplier base, mid-tier components, procurement law and skilled-welder pool to absorb it have not.",
-          "posture": ""
-        },
-        {
-          "date": "2026-07-01",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The Backup Nobody Owns: How GPS Jamming Is Making Timing Resilience a Civil-Infrastructure Duty",
-          "summary": "Persistent GNSS jamming and spoofing are converting positioning-navigation-timing resilience from a military and aviation-safety concern into a budgeted civil critical-infrastructure obligation, as...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-06-24",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The Warm-Base Turn: How the West Pays Industry to Hold Capacity It May Never Fire",
-          "summary": "Western defence procurement is shifting from buying end-items to buying standing, surge-ready capacity through multiyear demand guarantees, framework agreements, demand aggregation and state credit...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-06-17",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Flipping the Cost Curve: Europe's Quiet Pivot to Attritable Counter-Drone Air Defence",
-          "summary": "Beneath Europe's rearmament-and-3.5%-GDP narrative, the binding 2026 constraint is air defence's cost-exchange ratio, and EU money, NATO procurement mechanics and battlefield doctrine are buying...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-06-10",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Mass Without Movement: How 'Military Schengen' Is Reclassifying Civilian Transport as Dual-Use Defence Infrastructure",
-          "summary": "Beneath the headline of European rearmament, the binding constraint on deterrence has shifted from spending to movement; through 2026 the EU's Military Mobility Regulation is converting civilian...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-06-05",
-          "kind": "tracker",
-          "type": "Change Tracker",
-          "title": "Europe's rearmament accelerates as the US security guarantee fades",
-          "summary": "Inaugural Change Tracker on Defence, Security and Resilience. Eight signals: 6 Accelerating (NATO 5% target and European rearmament, EU defence-industrial programme EDIP/SAFE, counter-drone defence...",
-          "posture": ""
-        },
-        {
-          "date": "2026-06-03",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Upstream of the Shell: The Energetics Chokepoint Beneath Europe's Rearmament",
-          "summary": "The binding constraint on European rearmament has migrated upstream from budgets to energetic-materials feedstock.",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-05-27",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Re-Rated: How EU Sustainable-Finance Rules Quietly Switched Defence from Excluded to Eligible",
-          "summary": "Beneath the ReArm Europe fiscal escalation narrative, the EU's sustainable-finance rulebook has been re-engineered to admit defence as SDG-16-aligned: the 30 December 2025 Commission Notice plus...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-05-20",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The Resilience Mandate: How Europe Is Making Whole-of-Society Security a Binding Private-Sector Duty",
-          "summary": "Beneath headline rearmament, European security is being institutionalised as a binding, distributed obligation on companies, critical-infrastructure operators and households; 2026 is the year...",
-          "posture": "Prepare"
-        },
-        {
-          "date": "2026-05-19",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "The Vulnerability Triage Era",
-          "summary": "Beneath the AI-cyber arms-race narrative, NIST's 15 April 2026 retreat to risk-based NVD triage, ENISA's elevation to CVE Root, and AI-scale vulnerability discovery are simultaneously fragmenting...",
-          "posture": ""
-        },
-        {
-          "date": "2026-05-16",
-          "kind": "scan",
-          "type": "Signal Scan",
-          "title": "Drones as First Responders",
-          "summary": "The operational reset of American policing is happening through commercial drone vendors, not the police-reform or AI-accountability debate.",
-          "posture": ""
-        },
-        {
-          "date": "2026-05-13",
-          "kind": "brief",
-          "type": "Decision Intelligence",
-          "title": "Hard Power, Soft Frontiers",
-          "summary": "Defence has stopped being a sector. The boundary between hard military capability, civil resilience, critical-infrastructure protection, supply-chain security and information integrity has dissolved...",
           "posture": ""
         }
       ]

@@ -5,8 +5,24 @@
 <link>https://decision-intel.shapingtomorrow.com/trends/</link>
 <description>Momentum scans from the Shaping Tomorrow horizon. Each Change Tracker reads across the recent evidence on one topic, labelling the signals beneath it as Accelerating, Stable or Fading, and surfacing the wild cards worth watching.</description>
 <language>en-gb</language>
-<lastBuildDate>Fri, 04 Dec 2026 12:38:59 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 10:22:30 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/trends/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Hormuz attacks ease but persist as France stalls and US tariffs widen</title>
+<link>https://decision-intel.shapingtomorrow.com/trends/geopolitics-economic-fragmentation/2026-12-04/tracker.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/trends/geopolitics-economic-fragmentation/2026-12-04/tracker.html</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<category>Geopolitics and Economic Fragmentation</category>
+<description>Seventh cycle. The IMO confirmed 24 Hormuz incidents in November after 34 in October, with at least 25 seafarers killed, and France's National Assembly unanimously rejected the 2027 revenue bill. USTR proposed tariffs on 14 economies and the Commission proposed a 22nd Russia package while US Russia tariffs stay waived; China formalised a two-month minerals pause to 10 January. Elections, sanctions and the new excess-capacity tariffs are Accelerating; Gulf shipping risk and...</description>
+</item>
+<item>
+<title>Missiles reach Poland and sabotage rises 16% as the US review slips</title>
+<link>https://decision-intel.shapingtomorrow.com/trends/defence-security-resilience/2026-12-04/tracker.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/trends/defence-security-resilience/2026-12-04/tracker.html</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<category>Defence, Security and Resilience</category>
+<description>Seventh cycle. A Russian Kh-101 cruise missile was among objects that crossed into Poland, NATO jets twice failed to shoot down a drone over Lithuania, and the IISS counts a 16% rise in sabotage on European infrastructure. US tankers left RAF Mildenhall over an Iranian threat, and the Pentagon's Europe review is delayed with no new timeline. The first SAFE loan round closed and Germany will fund a joint venture to build Ukrainian drones. Counter-drone defence, hybrid...</description>
+</item>
 <item>
 <title>Safety testers lose sight of frontier AI as California sues OpenAI</title>
 <link>https://decision-intel.shapingtomorrow.com/trends/ai-automation/2026-12-03/tracker.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Thu, 16 Jul 2026 08:00:00 +0000</pubDate>
 <category>Financial Services and the Future of Money</category>
 <description>Third Change Tracker on Financial Services and the Future of Money. Nine signals: 6 Accelerating (US stablecoin rulemaking, retail digital euro, UK systemic stablecoin regime, interbank tokenised-deposit clearing, stablecoin deposit disintermediation, agent-initiated machine payments), 2 Stable (wholesale cross-border tokenised settlement, tokenised funds and on-chain MMFs), 1 Fading (cash displacement). The Bank of England systemic stablecoin regime is new to the register...</description>
-</item>
-<item>
-<title>US pharma tariffs near enforcement; global health financing retreats</title>
-<link>https://decision-intel.shapingtomorrow.com/trends/health-life-sciences-care-systems/2026-07-10/tracker.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/trends/health-life-sciences-care-systems/2026-07-10/tracker.html</guid>
-<pubDate>Fri, 10 Jul 2026 08:00:00 +0000</pubDate>
-<category>Health, Life Sciences and Care Systems</category>
-<description>Second Change Tracker on Health, Life Sciences and Care Systems. Ten signals: 4 Accelerating (US pharma tariffs and MFN pricing, global health financing retrenchment, US vaccine-policy disruption, Medicare GLP-1 access expansion), 5 Stable (EU Critical Medicines Act, antibiotic pipeline shortfall, UK social care workforce reform, AI-designed drug discovery, NHS neighbourhood health shift), 1 Fading (pandemic-preparedness governance). The Section 232 tariff reaches...</description>
-</item>
-<item>
-<title>EU migration rules go live as the labour squeeze turns permanent</title>
-<link>https://decision-intel.shapingtomorrow.com/trends/demographics-migration-labour-markets/2026-07-09/tracker.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/trends/demographics-migration-labour-markets/2026-07-09/tracker.html</guid>
-<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
-<category>Demographics, Migration and Labour Markets</category>
-<description>Second Change Tracker on Demographics, Migration and Labour Markets. Eight signals: 3 Accelerating (European migration restriction, below-replacement fertility, skilled-talent migration competition), 5 Stable (US net migration, working-age contraction and ageing, retirement-age reform, care and health workforce shortage, AI as a partial demographic offset), 0 Fading. The EU Pact on Migration and Asylum and the Talent Pool regulation both entered into force; two July...</description>
 </item>
 </channel>
 </rss>

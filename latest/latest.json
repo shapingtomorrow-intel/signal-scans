@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-06T09:37:58Z",
+  "generated": "2026-12-07T09:38:50Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "Australia Pays for 25,000 Third-Year Backpacker Places by Slowing UK Working Holiday Visas",
-      "date": "2026-12-06",
-      "topic": "Demographics, Migration & Labour Markets",
-      "topic_slug": "demographics-migration-labour-markets",
+      "title": "New UK Bill Would Let Ministers Add EU Rulebooks Without a Fresh Act of Parliament",
+      "date": "2026-12-07",
+      "topic": "Regulation, Standards & Policy Change",
+      "topic_slug": "regulation-standards-policy-change",
       "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-12-06-uk-visa-delay-funds-backpacker-places/scan.html"
+      "url": "https://decision-intel.shapingtomorrow.com/scans/regulation-standards-policy-change/2026-12-07-uk-power-to-add-eu-rulebooks/scan.html"
     },
     "change_tracker": {
       "title": "Hormuz attacks ease but persist as France stalls and US tariffs widen",

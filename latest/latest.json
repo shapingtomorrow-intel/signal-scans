@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-07T09:38:50Z",
+  "generated": "2026-12-08T09:42:20Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "New UK Bill Would Let Ministers Add EU Rulebooks Without a Fresh Act of Parliament",
-      "date": "2026-12-07",
-      "topic": "Regulation, Standards & Policy Change",
-      "topic_slug": "regulation-standards-policy-change",
+      "title": "Brazil’s Regulator Proposes Unpaid Solar Cuts for the Mid-Size Plants Businesses and Funds Own",
+      "date": "2026-12-08",
+      "topic": "Energy & Infrastructure",
+      "topic_slug": "energy-infrastructure-climate-resilience",
       "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/regulation-standards-policy-change/2026-12-07-uk-power-to-add-eu-rulebooks/scan.html"
+      "url": "https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-12-08-unpaid-cuts-reach-mid-size-solar/scan.html"
     },
     "change_tracker": {
       "title": "Hormuz attacks ease but persist as France stalls and US tariffs widen",

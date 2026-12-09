@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-08T09:42:20Z",
+  "generated": "2026-12-09T09:43:47Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "Brazil’s Regulator Proposes Unpaid Solar Cuts for the Mid-Size Plants Businesses and Funds Own",
-      "date": "2026-12-08",
-      "topic": "Energy & Infrastructure",
-      "topic_slug": "energy-infrastructure-climate-resilience",
+      "title": "Japan Plans to Count More as Defence Spending as Suppliers Are Told to Expect Fewer Orders",
+      "date": "2026-12-09",
+      "topic": "Defence, Security & Resilience",
+      "topic_slug": "defence-security-resilience",
       "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-12-08-unpaid-cuts-reach-mid-size-solar/scan.html"
+      "url": "https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-12-09-japan-widens-defence-count/scan.html"
     },
     "change_tracker": {
       "title": "Hormuz attacks ease but persist as France stalls and US tariffs widen",
@@ -19,13 +19,13 @@
       "url": "https://decision-intel.shapingtomorrow.com/trends/geopolitics-economic-fragmentation/2026-12-04/tracker.html"
     },
     "decision_intelligence": {
-      "title": "Angry Voters Will Reshape Trade, Budgets and Borders in 2027",
-      "date": "2026-12-02",
-      "topic": "Geopolitics & Economic Fragmentation",
-      "topic_slug": "geopolitics-economic-fragmentation",
+      "title": "Care, Cures and Outbreaks Will Increasingly Test Who Pays for Health in 2027",
+      "date": "2026-12-09",
+      "topic": "Health, Life Sciences & Care Systems",
+      "topic_slug": "health-life-sciences-care-systems",
       "posture": "",
-      "company": "geopolitics-economic-fragmentation-sample",
-      "url": "https://decision-intel.shapingtomorrow.com/si/angry-voters-will-reshape-trade-budgets-and-borders-in-2027/"
+      "company": "Sample: Health, Life Sciences and Care Systems",
+      "url": "https://decision-intel.shapingtomorrow.com/si/care-cures-and-outbreaks-will-increasingly-test-who-pays-for-health-in-2027/"
     },
     "action_triggers": {
       "title": "Tariffs and Export Licences Will Outlast This Year's Voter Backlash",

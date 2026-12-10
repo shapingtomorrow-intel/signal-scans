@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T09:43:47Z",
+  "generated": "2026-12-10T09:41:37Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
@@ -11,12 +11,12 @@
       "url": "https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-12-09-japan-widens-defence-count/scan.html"
     },
     "change_tracker": {
-      "title": "Hormuz attacks ease but persist as France stalls and US tariffs widen",
-      "date": "2026-12-04",
-      "topic": "Geopolitics and Economic Fragmentation",
-      "topic_slug": "geopolitics-economic-fragmentation",
+      "title": "Shipping's carbon price slips to late 2027 as December rates bounce",
+      "date": "2026-12-10",
+      "topic": "Transport, Logistics & Supply Chains",
+      "topic_slug": "transport-logistics-supply-chains",
       "posture": "",
-      "url": "https://decision-intel.shapingtomorrow.com/trends/geopolitics-economic-fragmentation/2026-12-04/tracker.html"
+      "url": "https://decision-intel.shapingtomorrow.com/trends/transport-logistics-supply-chains/2026-12-10/tracker.html"
     },
     "decision_intelligence": {
       "title": "Care, Cures and Outbreaks Will Increasingly Test Who Pays for Health in 2027",
@@ -28,12 +28,12 @@
       "url": "https://decision-intel.shapingtomorrow.com/si/care-cures-and-outbreaks-will-increasingly-test-who-pays-for-health-in-2027/"
     },
     "action_triggers": {
-      "title": "Tariffs and Export Licences Will Outlast This Year's Voter Backlash",
-      "date": "2026-12-03",
-      "topic": "Geopolitics & Economic Fragmentation",
-      "topic_slug": "geopolitics-economic-fragmentation",
+      "title": "Governments Will Cap What They Pay for Care and Leave Residents, Families and Councils the Rest",
+      "date": "2026-12-10",
+      "topic": "Health, Life Sciences & Care Systems",
+      "topic_slug": "health-life-sciences-care-systems",
       "posture": "",
-      "url": "https://decision-intel.shapingtomorrow.com/si/geopolitics-economic-fragmentation-action-triggers-2026-12-03/"
+      "url": "https://decision-intel.shapingtomorrow.com/si/health-life-sciences-care-systems-action-triggers-2026-12-10/"
     }
   }
 }

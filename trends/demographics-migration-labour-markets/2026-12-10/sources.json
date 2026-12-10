@@ -1,0 +1,504 @@
+[
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Health care employment continued to trend up in November (+17,000) but at a slower pace than the average monthly gain over the prior 12 months (+30,000).",
+  "verbatim_list": [
+   "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent, the U.S. Bureau of Labor Statistics reported today.",
+   "With these revisions, employment in September and October combined is 78,000 lower than previously reported."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 1,
+  "publisher": "US Bureau of Labor Statistics",
+  "title": "The Employment Situation, November 2026",
+  "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+  "publication_date": "2026-12-04",
+  "date_source": "byline",
+  "date_evidence": "8:30 a.m. (ET) Friday, December 4, 2026",
+  "verified_at": "2026-12-10T01:11:10Z",
+  "cluster": "Fewer workers, flat US hiring and uneven birth gains",
+  "key_claim": "November 2026 payrolls were essentially flat at -6,000 with unemployment at 4.0 percent; health care added 17,000 against a 12-month average of 30,000; September and October were revised down a combined 78,000.",
+  "frame_summary": "An official statistical release with no argued stance: it reports a stalled labour market in which even health care, the steadiest source of hiring, is slowing.",
+  "signals_supported": [
+   "Breakeven hiring falls toward zero",
+   "Care and health workforce shortage"
+  ],
+  "note": "Release text is hard-wrapped; quotes span line breaks."
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Net migration was provisionally estimated at 77,000 in YE June 2026",
+  "verbatim_list": [
+   "Long-term immigration was provisionally estimated at 738,000 in year ending (YE) June 2026.",
+   "has more than halved compared with YE June 2025 (updated to 204,000)."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 1,
+  "publisher": "Office for National Statistics",
+  "title": "Long-term international migration, provisional: year ending June 2026",
+  "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
+  "publication_date": "2026-11-26",
+  "date_source": "byline",
+  "date_evidence": "Release date: 26 November 2026",
+  "verified_at": "2026-12-10T01:11:40Z",
+  "cluster": "Migration falls fast, but new removal and fee rules stall",
+  "key_claim": "Provisional UK net migration fell to 77,000 in the year ending June 2026, more than halving from a revised 204,000, with immigration down 17% to 738,000 and non-EU+ net migration down from 379,000 to 258,000.",
+  "frame_summary": "The ONS presents a statistical record of a sharp, policy-era contraction in UK net migration, framed as provisional and subject to revision rather than as a settled trend.",
+  "signals_supported": [
+   "European migration restriction tightens"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Workers in occupations below RQF 6 will no longer face the 15-year pathway proposed in the consultation.",
+  "verbatim_list": [
+   "Those entering after that point will qualify through the standard 10-year Earned Settlement pathway.",
+   "This reduces the central estimate to 1.4 million."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 1,
+  "publisher": "GOV.UK (Home Office)",
+  "title": "A Fairer Pathway to Settlement: Government response to the consultation",
+  "url": "https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation",
+  "publication_date": "2026-11-12",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "govuk:first-published-at 2026-11-12T10:20:12+00:00; visible line: Updated 12 November 2026",
+  "verified_at": "2026-12-10T01:12:12Z",
+  "cluster": "Migration falls fast, but new removal and fee rules stall",
+  "key_claim": "The government's response sets a 10-year baseline for settlement, drops the proposed 15-year route for workers below RQF 6, keeps a five-year route for care workers who arrived before May 2025 and meet their conditions, and cuts projected settlements from a central estimate of 1.9 million to 1.4 million.",
+  "frame_summary": "The Home Office argues that doubling the default wait for settlement is a fair, contribution-based reset, while presenting its concessions to care workers and lower-skilled workers as proof the policy is proportionate.",
+  "signals_supported": [
+   "European migration restriction tightens",
+   "Care and health workforce shortage"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "faithful_summary",
+  "verbatim_quote": "An agreement or arrangement concluded pursuant to paragraph 1 shall set out the following:",
+  "verbatim_list": null,
+  "date_age_band": "0-3m",
+  "tier": 1,
+  "publisher": "EUR-Lex (Official Journal of the European Union)",
+  "title": "Regulation (EU) 2026/2280 of the European Parliament and of the Council of 7 October 2026 establishing a common system for the return of third-country nationals staying illegally in the Union",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202602280",
+  "publication_date": "2026-10-15",
+  "date_source": "pdf:titlepage",
+  "date_evidence": "2026/2280 15.10.2026",
+  "verified_at": "2026-12-10T01:13:40Z",
+  "cluster": "Migration falls fast, but new removal and fee rules stall",
+  "key_claim": "Regulation (EU) 2026/2280, adopted on 7 October 2026 and published on 15 October 2026, replaces the 2008 Return Directive and in Article 14 allows returns to third countries with which there is an agreement or arrangement.",
+  "frame_summary": "The Regulation lays down return to third countries under agreement as a lawful but rights-conditioned tool: such agreements may only be concluded where non-refoulement and human rights standards are respected, and unaccompanied minors are excluded.",
+  "signals_supported": [
+   "European migration restriction tightens"
+  ],
+  "note": "The ELI HTML page returns no text to the fetcher; the OJ PDF was read instead. Application date not verified verbatim, so the body states none."
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "On 1 January 2026, the EU population was estimated at 452.0 million inhabitants, 706 000 more than the previous year.",
+  "verbatim_list": [
+   "Since 2012, the negative natural change in the EU population (more deaths than births) has been compensated by positive net migration."
+  ],
+  "date_age_band": "3-6m",
+  "tier": 1,
+  "publisher": "Eurostat",
+  "title": "EU population continued to grow in 2025",
+  "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260710-3",
+  "publication_date": "2026-07-10",
+  "date_source": "byline",
+  "date_evidence": "10 July 2026",
+  "verified_at": "2026-12-10T01:14:49Z",
+  "cluster": "Fewer workers, flat US hiring and uneven birth gains",
+  "key_claim": "The EU population reached 452.0 million on 1 January 2026, up 706,000 in a year, with deaths outnumbering births every year since 2012 and growth sustained by net migration.",
+  "frame_summary": "Eurostat presents continued EU population growth as entirely dependent on net migration offsetting a natural decline that has lasted over a decade.",
+  "signals_supported": [
+   "Working-age contraction and ageing",
+   "Below-replacement fertility broadens"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "令和８年6月末時点の１号特定技能外国人の在留者数は79,884人。",
+  "verbatim_list": [
+   "現行配分のままでは令和９年度後半に受入れ見込数（126,900人）を超える可能性がある。",
+   "分野全体の受入れ見込数は維持したまま、その配分を変更する。"
+  ],
+  "date_age_band": "0-3m",
+  "tier": 1,
+  "publisher": "Immigration Services Agency of Japan",
+  "title": "介護分野における特定技能１号・育成就労の受入れ見込数の配分変更（案）について (Draft change to the allocation of care-sector places between Specified Skilled Worker (i) and Employment for Skill Development)",
+  "url": "https://www.moj.go.jp/isa/content/001472908.pdf",
+  "publication_date": "2026-10-19",
+  "date_source": "pdf:titlepage",
+  "date_evidence": "令和８年 10 月 19 日（月）15:00～17:00 (agenda of the 15th expert panel, https://www.moj.go.jp/isa/content/001472902.pdf, which lists this paper as 資料３－２)",
+  "verified_at": "2026-12-10T01:11:19Z",
+  "cluster": "Countries find workers among people already inside",
+  "original_language": "ja",
+  "key_claim": "Care-sector Specified Skilled Worker (i) holders reached 79,884 at the end of June 2026 and could exceed the 126,900 cap in the second half of fiscal 2027, so the government proposes moving places from the new training route into that cap while keeping the sector total unchanged.",
+  "frame_summary": "The ISA and health ministry argue that employer demand for job-ready care workers has outrun the January 2026 projections, so a quota-neutral reallocation inside the fixed sector ceiling is the right fix rather than raising the ceiling.",
+  "signals_supported": [
+   "Asian economies open to foreign labour"
+  ],
+  "note": "The materials PDF carries no document-level date; the date is the panel meeting at which it was tabled. Cabinet adoption was still pending at the cycle date."
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "We project net migration of −890,000 to −340,000 this year.",
+  "verbatim_list": [
+   "We estimate that net migration was between −260,000 and −70,000 in 2025.",
+   "We estimate breakeven job growth at roughly 15,000 to 30,000 a month in 2026, down from about 190,000 in 2024."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 2,
+  "publisher": "Brookings",
+  "title": "Macroeconomic implications of immigration flows, 2025-2028: December 2026 update",
+  "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/",
+  "publication_date": "2026-12-01",
+  "date_source": "byline",
+  "date_evidence": "December 1, 2026",
+  "verified_at": "2026-12-10T01:11:10Z",
+  "cluster": "Fewer workers, flat US hiring and uneven birth gains",
+  "key_claim": "Brookings projects 2026 US net migration of -890,000 to -340,000, after -260,000 to -70,000 in 2025, and puts breakeven job growth at roughly 15,000 to 30,000 a month in 2026, down from about 190,000 in 2024.",
+  "frame_summary": "The paper argues that negative net migration is now a macroeconomic force in its own right, mechanically slowing labour-force, job and GDP growth, so weak payroll numbers have to be read against a much lower supply-side baseline.",
+  "signals_supported": [
+   "US net migration turns negative",
+   "Breakeven hiring falls toward zero"
+  ],
+  "note": "Title as published uses an en dash in 2025-2028; rendered with a hyphen under the house dash rule."
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Permanent migration to OECD countries declined by 1.6% in 2025, falling for the second consecutive year, but remained historically high at 6.1 million new permanent immigrants, 12.5% above its 2019 level, according to a new OECD report.",
+  "verbatim_list": null,
+  "date_age_band": "0-3m",
+  "tier": 2,
+  "publisher": "OECD",
+  "title": "Migration to OECD countries declines for second consecutive year, but remains high by historical standards",
+  "url": "https://www.oecd.org/en/about/news/press-releases/2026/11/migration-to-oecd-countries-declines-for-second-consecutive-year-but-remains-high-by-historical-standards.html",
+  "publication_date": "2026-11-12",
+  "date_source": "websearch:snippet",
+  "date_evidence": "The OECD’s International Migration Outlook 2026, published Nov. 12, put the total 1.6% below 2024",
+  "verified_at": "2026-12-10T01:15:55Z",
+  "cluster": "Countries find workers among people already inside",
+  "key_claim": "Permanent migration to OECD countries fell 1.6% in 2025 to 6.1 million, still 12.5% above 2019, while international student inflows dropped from 1.9 million to 1.6 million.",
+  "frame_summary": "The OECD frames the decline as modest and the level as still historically high, arguing that ageing, labour-short economies need migrants and should not waste their skills.",
+  "signals_supported": [
+   "Temporary residents moved to permanent status",
+   "US net migration turns negative"
+  ],
+  "note": "Press-release body not readable to the fetcher; quote and date taken from search snippets of the OECD page (date line from an econotimes snippet). Country-level figures not verified on the OECD page and not used."
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "But political salience should not be mistaken for operational effectiveness.",
+  "verbatim_list": [
+   "It therefore cannot be expected to meaningfully increase the EU’s overall return rate."
+  ],
+  "date_age_band": "3-6m",
+  "tier": 2,
+  "publisher": "Stiftung Wissenschaft und Politik (SWP)",
+  "title": "Return Hubs in European Migration Policy",
+  "url": "https://www.swp-berlin.org/publikation/return-hubs-in-european-migration-policy",
+  "publication_date": "2026-08-28",
+  "date_source": "byline",
+  "date_evidence": "SWP Comment 2026/C 36, 28.08.2026, 8 Seiten",
+  "verified_at": "2026-12-10T01:14:37Z",
+  "cluster": "Migration falls fast, but new removal and fee rules stall",
+  "key_claim": "SWP notes that EU institutions put the effective return rate at around 20 to 30 per cent and argues that return hubs cannot be expected to meaningfully raise the EU's overall return rate.",
+  "frame_summary": "SWP argues that return hubs are politically salient but operationally marginal, and warns against mistaking their prominence for a real fix to low EU return rates.",
+  "signals_supported": [
+   "European migration restriction tightens"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "A 30 de noviembre, 545 mil personas vinculadas al proceso estaban de alta en la Seguridad Social, 54 mil más que a finales de octubre, frente a los aumentos de 70 mil y 83 mil registrados en los dos meses anteriores",
+  "verbatim_list": [
+   "La regularización extraordinaria continúa favoreciendo el crecimiento de la afiliación, aunque su impulso se modera gradualmente."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 2,
+  "publisher": "CaixaBank Research",
+  "title": "Resiliente comportamiento del mercado laboral en noviembre",
+  "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/espana/resiliente-comportamiento-del",
+  "publication_date": "2026-12-02",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "2026-12-02T15:24:49+01:00 (visible: 2 de diciembre de 2026)",
+  "verified_at": "2026-12-10T01:15:58Z",
+  "cluster": "Countries find workers among people already inside",
+  "original_language": "es",
+  "key_claim": "By 30 November, 545,000 people linked to Spain's extraordinary regularisation were registered with Social Security, 54,000 more than at the end of October, against monthly gains of 70,000 and 83,000 in the two previous months.",
+  "frame_summary": "CaixaBank Research argues that Spain's regularisation is still lifting job-registration growth, but that its boost is fading month by month and will keep moderating.",
+  "signals_supported": [
+   "Regularised residents lift Spanish job growth"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Hospitals drove job growth in the sector, adding 7,800 jobs, followed by nursing and residential care facilities, which added 6,600.",
+  "verbatim_list": null,
+  "date_age_band": "0-3m",
+  "tier": 3,
+  "publisher": "Healthcare Dive",
+  "title": "Healthcare job growth slows amid sluggish economy",
+  "url": "https://www.healthcaredive.com/news/healthcare-job-growth-slows-amid-sluggish-economy/876559/",
+  "publication_date": "2026-12-07",
+  "date_source": "byline",
+  "date_evidence": "Published Dec. 7, 2026",
+  "verified_at": "2026-12-10T01:11:10Z",
+  "cluster": "Migration falls fast, but new removal and fee rules stall",
+  "key_claim": "Healthcare added 17,000 jobs in November 2026, led by hospitals (+7,800) and nursing and residential care facilities (+6,600), down from almost 42,000 in October and a roughly 30,000 monthly average.",
+  "frame_summary": "The article argues that healthcare, long the labour market's reliable engine, is losing momentum as the wider economy stalls and federal Medicaid and ACA cuts loom over the sector.",
+  "signals_supported": [
+   "Care and health workforce shortage"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "North of the city, in Dutchess County, its Ferncliff Nursing Home has contracted from 309 available beds to 196.",
+  "verbatim_list": [
+   "He is an author of a study in JAMA Internal Medicine that found a 5% decrease in national nursing home capacity from 2019 to 2024.",
+   "Revoking legal status for certain immigrant groups has worsened staffing shortages."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 3,
+  "publisher": "KFF Health News",
+  "title": "Nursing Home Beds Are Becoming More Scarce",
+  "url": "https://kffhealthnews.org/aging/new-old-age-nursing-home-beds-scarce-capacity-baby-boomers-workforce/",
+  "publication_date": "2026-09-23",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "2026-09-23T09:00:00+00:00",
+  "verified_at": "2026-12-10T01:12:51Z",
+  "cluster": "Migration falls fast, but new removal and fee rules stall",
+  "key_claim": "US nursing home capacity fell 5% from 2019 to 2024 (JAMA Internal Medicine); in New York, Ferncliff Nursing Home shrank from 309 to 196 available beds, with staff shortages worsened by revoking legal status for immigrant groups.",
+  "frame_summary": "The article argues that nursing home supply is quietly contracting, through Medicaid underpayment, workforce shortages made worse by immigration policy, and the shift to home care, just as the baby-boom generation reaches peak long-term-care need.",
+  "signals_supported": [
+   "Care and health workforce shortage"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "No agreement has been signed yet.",
+  "verbatim_list": [
+   "Austrian Interior Minister Gerhard Karner said concrete negotiations with Rwanda were starting on Monday."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 3,
+  "publisher": "Greek City Times",
+  "title": "Greece Joins Four EU States in Rwanda Return Hub Plan",
+  "url": "https://greekcitytimes.com/2026/11/17/greece-eu-rwanda-return-hub-plan/",
+  "publication_date": "2026-11-16",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "article:published_time 2026-11-16T19:58:28+00:00",
+  "verified_at": "2026-12-10T01:14:12Z",
+  "cluster": "Migration falls fast, but new removal and fee rules stall",
+  "key_claim": "Greece, Germany, Austria, Denmark and the Netherlands plan a joint return hub in Rwanda with transfers targeted for 2027, but no agreement has been signed and negotiations were only starting.",
+  "frame_summary": "The article reports the Rwanda return-hub plan as an early-stage, unsigned initiative and stresses that it differs from the UK's abandoned scheme because failed asylum seekers would be returned there rather than have their claims examined there.",
+  "signals_supported": [
+   "European migration restriction tightens"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "DHS has suspended the fee pending further legal proceedings.",
+  "verbatim_list": [
+   "Three months later, in September 2026, the president issued a proclamation extending the fee for another year.",
+   "Meanwhile, in August 2026, the administration published a proposed rule to implement a $103,265 fee on all cap-subject H-1B petitions."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 3,
+  "publisher": "AIP (American Institute of Physics)",
+  "title": "Visa and immigration policy: $100,000 H-1B fee",
+  "url": "https://www.aip.org/research/visa-immigration/h-1b-fee",
+  "publication_date": "2026-11-23",
+  "date_source": "byline",
+  "date_evidence": "Last updated: November 23, 2026",
+  "verified_at": "2026-12-10T01:12:12Z",
+  "cluster": "Migration falls fast, but new removal and fee rules stall",
+  "key_claim": "A September 2026 proclamation extended the $100,000 H-1B fee for another year and an August 2026 proposed rule would set a $103,265 fee on all cap-subject petitions, but after a preliminary injunction DHS has suspended the fee pending further legal proceedings.",
+  "frame_summary": "A reference guide that tracks the fee's legal history and treats the administration's expanded fee proposal as a novel reading of the law that is likely to face legal challenge.",
+  "signals_supported": [
+   "Six-figure fee on skilled entry"
+  ],
+  "note": "Reference page showing only a last-updated date."
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "The third-quarter total fertility rate came in at 0.90, up 0.09 from 0.81 a year ago.",
+  "verbatim_list": [
+   "The total fertility rate for September stood at 0.95, up 0.10 from 0.85 in the same month last year.",
+   "Marriages in September totaled 16,299, down 2,156, or 11.7 percent, from the same month last year."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 3,
+  "publisher": "The Korea Herald",
+  "title": "South Korea's September births rise 12.2%, fertility rate climbs to 0.95",
+  "url": "https://mbiz.heraldcorp.com/article/10948687",
+  "publication_date": "2026-11-25",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "Published : Nov. 25, 2026 - 12:00:00",
+  "verified_at": "2026-12-10T01:12:29Z",
+  "cluster": "Fewer workers, flat US hiring and uneven birth gains",
+  "key_claim": "Korea's third-quarter total fertility rate was 0.90 and September's 0.95, while September marriages fell 11.7% to 16,299 and natural population change stayed negative.",
+  "frame_summary": "A straight data report treating the rebound as sustained, a third straight month of double-digit growth, while setting it against falling marriages and continued natural population decline.",
+  "signals_supported": [
+   "Below-replacement fertility broadens"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "September saw 25,113 births, up 12.2% (2,731) year on year.",
+  "verbatim_list": [
+   "The number of births in the first nine months of this year approached 219,000."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 3,
+  "publisher": "Korea.net",
+  "title": "Births hit all-time high of almost 219K in first 9 months of 2026",
+  "url": "https://www.korea.net/NewsFocus/Society/view?articleId=303546",
+  "publication_date": "2026-11-26",
+  "date_source": "byline",
+  "date_evidence": "By Aisylu Akhmetzianova / Nov 26, 2026",
+  "verified_at": "2026-12-10T01:12:29Z",
+  "cluster": "Fewer workers, flat US hiring and uneven birth gains",
+  "key_claim": "Korea recorded 25,113 births in September 2026, up 12.2%, and almost 219,000 in January to September, the highest growth on record for the period.",
+  "frame_summary": "A government outlet presents the figures as a record-breaking birth rebound, mentioning the marriage drop and natural decrease only as qualifiers.",
+  "signals_supported": [
+   "Below-replacement fertility broadens"
+  ]
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "The number of babies born to Japanese nationals in Japan in the first half of 2026 rose 1,379 from a year earlier to 320,458, marking the first increase in 11 years, health ministry data showed.",
+  "verbatim_list": [
+   "The preliminary number of births up to September, including Japanese nationals born abroad and foreigners born in Japan, fell 0.3 pct to 523,304."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 3,
+  "publisher": "Nation Thailand",
+  "title": "Japan's first-half births rise for the first time in 11 years",
+  "url": "https://www.nationthailand.com/news/world/40074046",
+  "publication_date": "2026-11-28",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "SATURDAY, NOVEMBER 28, 2026 (meta published 2026-11-28T21:46:00+07:00)",
+  "verified_at": "2026-12-10T01:12:29Z",
+  "cluster": "Fewer workers, flat US hiring and uneven birth gains",
+  "key_claim": "Births to Japanese nationals in Japan rose 1,379 to 320,458 in the first half of 2026, the first rise in 11 years, while preliminary January to September births including foreigners fell 0.3% to 523,304.",
+  "frame_summary": "The report presents a tentative first-half uptick against a long decline, with the ministry unable to say whether the full year will rise or fall, implying the rebound is fragile.",
+  "signals_supported": [
+   "Below-replacement fertility broadens"
+  ],
+  "note": "Jiji Press copy. Quote and list item each returned in two consecutive pieces split at a comma."
+ },
+ {
+  "topic": "Demographics, Migration and Labour Markets",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Between the broad target, the new program to grant permanent status to 200,000 temporary residents and the final year of a two-year program to give permanent residency to about 140,000 temporary residents, Canada could add more than 600,000 new permanent residents next year.",
+  "verbatim_list": [
+   "The government says its 2027-2029 immigration levels plan will admit 380,000 permanent residents and 370,000 temporary residents each year."
+  ],
+  "date_age_band": "0-3m",
+  "tier": 3,
+  "publisher": "BNN Bloomberg",
+  "title": "Canada’s new immigration plan revealed in federal budget",
+  "url": "https://www.bnnbloomberg.ca/business/politics/2026/11/06/canadas-new-immigration-plan-revealed-in-federal-budget/",
+  "publication_date": "2026-11-05",
+  "date_source": "byline",
+  "date_evidence": "Published: November 05, 2026 at 4:15p.m. EST",
+  "verified_at": "2026-12-10T01:13:03Z",
+  "cluster": "Countries find workers among people already inside",
+  "key_claim": "Canada's 2027-2029 levels plan holds 380,000 permanent and 370,000 temporary residents a year, but with conversion programmes more than 600,000 new permanent residents could be added next year; the Conservative critic accused the government of cooking the books.",
+  "frame_summary": "The article argues that Canada's flat headline targets understate actual permanent-resident intake, because large off-target conversions of temporary residents sit outside the plan, which opens the government to charges of gaming the numbers.",
+  "signals_supported": [
+   "Temporary residents moved to permanent status"
+  ]
+ }
+]

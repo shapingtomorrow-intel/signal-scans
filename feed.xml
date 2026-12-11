@@ -5,8 +5,16 @@
 <link>https://decision-intel.shapingtomorrow.com/</link>
 <description>Daily weak-signal scans from the Shaping Tomorrow horizon. Each scan surfaces one structural development beneath the consensus narrative, with a tier-classified evidence base and a decision posture (Monitor, Prepare, or Decide).</description>
 <language>en-gb</language>
-<lastBuildDate>Thu, 10 Dec 2026 09:30:04 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 09:30:10 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Amazon Matches FedEx to the Penny as US Parcel Delivery Turns Price-Led</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-12-11-parcel-turns-price-led/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-12-11-parcel-turns-price-led/scan.html</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<category>Transport, Logistics &amp; Supply Chains</category>
+<description>US parcel delivery has turned price-led: USPS, UPS, FedEx and now Amazon Shipping are all raising unit prices into falling volumes. The 2027 increases land between 21 December and 5 January, with surcharges rising faster than the 5.9% base rates.</description>
+</item>
 <item>
 <title>Japan Plans to Count More as Defence Spending as Suppliers Are Told to Expect Fewer Orders</title>
 <link>https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-12-09-japan-widens-defence-count/scan.html</link>
@@ -398,14 +406,6 @@
 <pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
 <category>Regulation, Standards &amp; Policy Change</category>
 <description>Free access to EU harmonised standards could cost national standards bodies up to EUR 30 million a year, while support to offset it is optional. Common specifications give the Commission a fallback if standards run late.</description>
-</item>
-<item>
-<title>Italy Programmes 165,850 Work Places for 2027, but 2025 Work Permits Reached About a Third of the Quota</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-11-08-quota-ceiling-not-flow/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-11-08-quota-ceiling-not-flow/scan.html</guid>
-<pubDate>Sun, 08 Nov 2026 08:00:00 +0000</pubDate>
-<category>Demographics, Migration &amp; Labour Markets</category>
-<description>Italy's work-visa quota is a ceiling, not a flow: 2025 work permits reached about a third of the places programmed. Cohort tracking shows 16.9% of 2024 places became permits, firms expect 90% of foreign hires to be people already resident, and family and protection routes carry most arrivals.</description>
 </item>
 </channel>
 </rss>

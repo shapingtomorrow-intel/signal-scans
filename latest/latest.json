@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-10T09:41:37Z",
+  "generated": "2026-12-11T09:39:57Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "Japan Plans to Count More as Defence Spending as Suppliers Are Told to Expect Fewer Orders",
-      "date": "2026-12-09",
-      "topic": "Defence, Security & Resilience",
-      "topic_slug": "defence-security-resilience",
-      "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-12-09-japan-widens-defence-count/scan.html"
-    },
-    "change_tracker": {
-      "title": "Shipping's carbon price slips to late 2027 as December rates bounce",
-      "date": "2026-12-10",
+      "title": "Amazon Matches FedEx to the Penny as US Parcel Delivery Turns Price-Led",
+      "date": "2026-12-11",
       "topic": "Transport, Logistics & Supply Chains",
       "topic_slug": "transport-logistics-supply-chains",
+      "posture": "Prepare",
+      "url": "https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-12-11-parcel-turns-price-led/scan.html"
+    },
+    "change_tracker": {
+      "title": "US loses measles elimination as Ebola deaths pass 6,000",
+      "date": "2026-12-11",
+      "topic": "Health, Life Sciences and Care Systems",
+      "topic_slug": "health-life-sciences-care-systems",
       "posture": "",
-      "url": "https://decision-intel.shapingtomorrow.com/trends/transport-logistics-supply-chains/2026-12-10/tracker.html"
+      "url": "https://decision-intel.shapingtomorrow.com/trends/health-life-sciences-care-systems/2026-12-11/tracker.html"
     },
     "decision_intelligence": {
       "title": "Care, Cures and Outbreaks Will Increasingly Test Who Pays for Health in 2027",

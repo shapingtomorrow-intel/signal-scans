@@ -5,8 +5,24 @@
 <link>https://decision-intel.shapingtomorrow.com/</link>
 <description>Daily weak-signal scans from the Shaping Tomorrow horizon. Each scan surfaces one structural development beneath the consensus narrative, with a tier-classified evidence base and a decision posture (Monitor, Prepare, or Decide).</description>
 <language>en-gb</language>
-<lastBuildDate>Fri, 11 Dec 2026 09:30:10 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:30:12 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>UK Chatbot Rules Would Make the App, Not the Model Maker, Answer for Illegal Output</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/ai-automation/2026-12-12-uk-chatbot-duties-land-on-apps/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/ai-automation/2026-12-12-uk-chatbot-duties-land-on-apps/scan.html</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<category>Artificial Intelligence &amp; Automation</category>
+<description>UK chatbot duties are being written for the app that faces the user, not the model maker. A December 2026 Online Safety Act consultation and an October product-liability review both reach consumer AI apps in 2027, without an AI bill.</description>
+</item>
+<item>
+<title>Employers Call AI Reskilling a Top Priority as Fewer Workers Get Trained</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/workforce-skills-organisational-change/2026-12-12-ai-training-reaches-fewer-workers/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/workforce-skills-organisational-change/2026-12-12-ai-training-reaches-fewer-workers/scan.html</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<category>Workforce, Skills &amp; Organisational Change</category>
+<description>Employers call AI reskilling a top priority while fewer workers report getting training. Worker surveys show access to learning and AI training falling in 2026 as AI use rises, and few firms have built AI into workforce plans.</description>
+</item>
 <item>
 <title>Amazon Matches FedEx to the Penny as US Parcel Delivery Turns Price-Led</title>
 <link>https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-12-11-parcel-turns-price-led/scan.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
 <category>Energy &amp; Infrastructure</category>
 <description>Europe's planned grid equipment additions peak together between 2028 and 2032, inside today's long lead times. Delivery slots, not demand visibility, will decide which projects energise on time.</description>
-</item>
-<item>
-<title>FDIC Would End In-House Deposit Insurance Calculation at 31 Banks, Five Holding About $6.8 Trillion</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/financial-services-future-of-money/2026-11-09-payout-build-moves-to-fdic/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/financial-services-future-of-money/2026-11-09-payout-build-moves-to-fdic/scan.html</guid>
-<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
-<category>Financial Services &amp; Future of Money</category>
-<description>The FDIC proposes to rescind part 370, moving deposit-insurance payout readiness from 31 banks' own systems to its own. Public evidence that its systems can pay at scale is still missing.</description>
-</item>
-<item>
-<title>Free EU Standards Cost National Bodies Up to EUR 30 Million a Year and Support Is Optional</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/regulation-standards-policy-change/2026-11-09-free-standards-optional-offset/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/regulation-standards-policy-change/2026-11-09-free-standards-optional-offset/scan.html</guid>
-<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
-<category>Regulation, Standards &amp; Policy Change</category>
-<description>Free access to EU harmonised standards could cost national standards bodies up to EUR 30 million a year, while support to offset it is optional. Common specifications give the Commission a fallback if standards run late.</description>
 </item>
 </channel>
 </rss>

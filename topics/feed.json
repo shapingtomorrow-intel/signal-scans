@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T09:38:45Z",
+  "generated": "2026-12-13T18:32:31Z",
   "source": "https://decision-intel.shapingtomorrow.com/topics/feed.json",
   "topics": [
     {
@@ -402,7 +402,7 @@
       "description": "Health-system reform, social care, life-sciences breakthroughs, care at home, AI in clinical workflows. What this changes for providers, payers, people who use care and adjacent industries.",
       "topic_landing_url": "https://decision-intel.shapingtomorrow.com/topics/health-life-sciences-care-systems/",
       "topic_history_url": "https://decision-intel.shapingtomorrow.com/topics/health-life-sciences-care-systems/history/",
-      "latest_read": "From January 2027 the FDA will give drugmakers its review of every novel drug to hand to foreign regulators. That puts a rival to EMA's public assessment reports in sponsors' hands, letting...",
+      "latest_read": "From January 2027 the FDA will give drugmakers its review of every novel drug to hand to foreign regulators. Those regulators keep the decision and favour public assessment reports, so uptake turns...",
       "latest_dates": {
         "scan": "2026-12-13",
         "tracker": "2026-12-11",
@@ -415,7 +415,7 @@
           "kind": "scan",
           "type": "Signal Scan",
           "title": "The FDA Will Hand Drugmakers Its Reviews to Carry to Foreign Regulators From January 2027",
-          "summary": "From January 2027 the FDA will give drugmakers its review of every novel drug to hand to foreign regulators. That puts a rival to EMA's public assessment reports in sponsors' hands, letting...",
+          "summary": "From January 2027 the FDA will give drugmakers its review of every novel drug to hand to foreign regulators. Those regulators keep the decision and favour public assessment reports, so uptake turns...",
           "posture": "Prepare"
         },
         {

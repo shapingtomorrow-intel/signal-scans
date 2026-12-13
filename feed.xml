@@ -5,7 +5,7 @@
 <link>https://decision-intel.shapingtomorrow.com/</link>
 <description>Daily weak-signal scans from the Shaping Tomorrow horizon. Each scan surfaces one structural development beneath the consensus narrative, with a tier-classified evidence base and a decision posture (Monitor, Prepare, or Decide).</description>
 <language>en-gb</language>
-<lastBuildDate>Sun, 13 Dec 2026 09:30:51 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 18:32:22 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/feed.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>The Fed Raised Rates Days After Payrolls Fell, Reading Jobs Against a Shrinking Workforce</title>
@@ -14,6 +14,14 @@
 <pubDate>Sun, 13 Dec 2026 08:00:00 +0000</pubDate>
 <category>Demographics, Migration &amp; Labour Markets</category>
 <description>A shrinking US workforce now lets payrolls fall while unemployment drops, and the Fed has started reading jobs that way. It raised rates five days after November payrolls fell by 6,000, with breakeven job growth heading toward zero or below in 2027 and 2028.</description>
+</item>
+<item>
+<title>The FDA Will Hand Drugmakers Its Reviews to Carry to Foreign Regulators From January 2027</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/health-life-sciences-care-systems/2026-12-13-fda-review-travels-with-sponsor/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/health-life-sciences-care-systems/2026-12-13-fda-review-travels-with-sponsor/scan.html</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0000</pubDate>
+<category>Health, Life Sciences &amp; Care Systems</category>
+<description>From January 2027 the FDA will give drugmakers its review of every novel drug to hand to foreign regulators. Those regulators keep the decision and favour public assessment reports, so uptake turns on whether they accept a sponsor-held document.</description>
 </item>
 <item>
 <title>UK Chatbot Rules Would Make the App, Not the Model Maker, Answer for Illegal Output</title>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
 <category>Geopolitics &amp; Economic Fragmentation</category>
 <description>Congo is putting unworked mining titles on notice, so idle permits are no longer cheap options. The cadastre referred 296 titles on 29 October, with a 45-day defence window and a five-year bar on cancelled holders.</description>
-</item>
-<item>
-<title>Supervisors Ask Insurers to Price Prevention as Reinsurance Rates Fall Into 2027</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/climate-nature-food-systems/2026-11-10-prevention-priced-as-reinsurance-softens/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/climate-nature-food-systems/2026-11-10-prevention-priced-as-reinsurance-softens/scan.html</guid>
-<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
-<category>Climate, Nature &amp; Food Systems</category>
-<description>Supervisors want insurers to price prevention just as record reinsurance capital cuts the premiums that would reward it. The 1 January 2027 renewals are the test, so adaptation cases should clear on avoided loss, not premium savings.</description>
 </item>
 </channel>
 </rss>

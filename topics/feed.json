@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T13:24:05Z",
+  "generated": "2026-12-14T14:04:28Z",
   "source": "https://decision-intel.shapingtomorrow.com/topics/feed.json",
   "topics": [
     {
@@ -14,9 +14,17 @@
         "scan": "2026-12-14",
         "tracker": "2026-11-20",
         "di": "2026-12-15",
-        "cc": "2026-10-16"
+        "cc": "2026-12-16"
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "kind": "cross_cutter",
+          "type": "Action Triggers",
+          "title": "Companies Will Have to Prove Compliance Before Europe Finishes Writing the Rules",
+          "summary": "Deadlines are arriving before the national laws and technical standards that explain them, and Brussels is taking more enforcement into its own hands. Firms will need their own evidence of compliance.",
+          "posture": ""
+        },
         {
           "date": "2026-12-15",
           "kind": "brief",

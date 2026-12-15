@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-14T09:39:00Z",
+  "generated": "2026-12-15T09:40:22Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "A Failed US Stablecoin Trust Bank Has Two Possible Receivers and No Named Funding Source",
-      "date": "2026-12-14",
-      "topic": "Financial Services & Future of Money",
-      "topic_slug": "financial-services-future-of-money",
+      "title": "US Data Centre Cost Law Reaches Sites Already Connected, Not Only New Ones",
+      "date": "2026-12-15",
+      "topic": "Energy & Infrastructure",
+      "topic_slug": "energy-infrastructure-climate-resilience",
       "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/financial-services-future-of-money/2026-12-14-trust-bank-stablecoins-lack-receiver/scan.html"
+      "url": "https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-12-15-data-centre-law-reprices-connected-sites/scan.html"
     },
     "change_tracker": {
       "title": "US loses measles elimination as Ebola deaths pass 6,000",
@@ -19,21 +19,21 @@
       "url": "https://decision-intel.shapingtomorrow.com/trends/health-life-sciences-care-systems/2026-12-11/tracker.html"
     },
     "decision_intelligence": {
-      "title": "Care, Cures and Outbreaks Will Increasingly Test Who Pays for Health in 2027",
-      "date": "2026-12-09",
-      "topic": "Health, Life Sciences & Care Systems",
-      "topic_slug": "health-life-sciences-care-systems",
+      "title": "Europe Starts Enforcing Rules It Has Not Finished Writing",
+      "date": "2026-12-15",
+      "topic": "Regulation, Standards & Policy Change",
+      "topic_slug": "regulation-standards-policy-change",
       "posture": "",
-      "company": "Sample: Health, Life Sciences and Care Systems",
-      "url": "https://decision-intel.shapingtomorrow.com/si/care-cures-and-outbreaks-will-increasingly-test-who-pays-for-health-in-2027/"
+      "company": "Sample Showcase: Regulation, Standards and Policy Change",
+      "url": "https://decision-intel.shapingtomorrow.com/si/europe-starts-enforcing-rules-it-has-not-finished-writing/"
     },
     "action_triggers": {
-      "title": "Governments Will Cap What They Pay for Care and Leave Residents, Families and Councils the Rest",
-      "date": "2026-12-10",
-      "topic": "Health, Life Sciences & Care Systems",
-      "topic_slug": "health-life-sciences-care-systems",
+      "title": "Companies Will Have to Prove Compliance Before Europe Finishes Writing the Rules",
+      "date": "2026-12-16",
+      "topic": "Regulation, Standards & Policy Change",
+      "topic_slug": "regulation-standards-policy-change",
       "posture": "",
-      "url": "https://decision-intel.shapingtomorrow.com/si/health-life-sciences-care-systems-action-triggers-2026-12-10/"
+      "url": "https://decision-intel.shapingtomorrow.com/si/sample-regulation-standards-policy-change-cross-cutter-2026-12-16/"
     }
   }
 }

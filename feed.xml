@@ -5,8 +5,24 @@
 <link>https://decision-intel.shapingtomorrow.com/</link>
 <description>Daily weak-signal scans from the Shaping Tomorrow horizon. Each scan surfaces one structural development beneath the consensus narrative, with a tier-classified evidence base and a decision posture (Monitor, Prepare, or Decide).</description>
 <language>en-gb</language>
-<lastBuildDate>Mon, 14 Dec 2026 09:30:18 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:30:14 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>US Data Centre Cost Law Reaches Sites Already Connected, Not Only New Ones</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-12-15-data-centre-law-reprices-connected-sites/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-12-15-data-centre-law-reprices-connected-sites/scan.html</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<category>Energy &amp; Infrastructure</category>
+<description>America's new data centre cost law can reprice sites already connected, not only new ones. Its retail cost floor covers only connections after 3 December 2026, but FERC's rule must set revised transmission rates for existing data centre customers and states' rate-class power has no connection-date limit, so the installed fleet is open to repricing from 2028.</description>
+</item>
+<item>
+<title>Western Cape Rations Water Before Any Shortage, and Irrigation Takes the Larger Cut</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/climate-nature-food-systems/2026-12-15-cape-drought-cut-falls-on-irrigation/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/climate-nature-food-systems/2026-12-15-cape-drought-cut-falls-on-irrigation/scan.html</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<category>Climate, Nature &amp; Food Systems</category>
+<description>The Western Cape has begun rationing water before any shortage, and irrigation takes the larger cut. The precautionary cut from December 2026 is 15% for irrigation and 7% for domestic and industrial use, so the department's next decision after the 2027 winter is what export fruit and wine growers should plan around.</description>
+</item>
 <item>
 <title>A Failed US Stablecoin Trust Bank Has Two Possible Receivers and No Named Funding Source</title>
 <link>https://decision-intel.shapingtomorrow.com/scans/financial-services-future-of-money/2026-12-14-trust-bank-stablecoins-lack-receiver/scan.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Sat, 14 Nov 2026 08:00:00 +0000</pubDate>
 <category>Artificial Intelligence &amp; Automation</category>
 <description>UK financial firms lean ever harder on three AI model providers that sit outside critical-supplier oversight. The top three hold 54% of reported model relationships while all four designated Critical Third Parties are cloud firms, so firms' own registers and contracts carry the risk through 2027-2028.</description>
-</item>
-<item>
-<title>Youth Hiring Is Falling Most in the Jobs AI Barely Touches</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/workforce-skills-organisational-change/2026-11-14-youth-hiring-slump-outside-ai-jobs/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/workforce-skills-organisational-change/2026-11-14-youth-hiring-slump-outside-ai-jobs/scan.html</guid>
-<pubDate>Sat, 14 Nov 2026 08:00:00 +0000</pubDate>
-<category>Workforce, Skills &amp; Organisational Change</category>
-<description>Youth hiring is falling most in the jobs AI barely touches, pointing to a hiring slump rather than AI substitution. Statistics Canada's flow data show the less-exposed youth hiring rate down from 4.0% to 3.3%, so AI-justified graduate intake cuts risk a missing cohort.</description>
-</item>
-<item>
-<title>AI Hardware Becomes the Marginal Buyer of Transpacific Air Freight</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-11-13-ai-sets-airfreight-price/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-11-13-ai-sets-airfreight-price/scan.html</guid>
-<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
-<category>Transport, Logistics &amp; Supply Chains</category>
-<description>AI data-centre hardware has become the marginal buyer of transpacific air freight, displacing consumer e-commerce. Transpacific tonnage and spot rates are climbing on AI equipment flows while China and Hong Kong tonnage to Europe fell 17% in October, binding the 2027-2028 contracting rounds.</description>
 </item>
 </channel>
 </rss>

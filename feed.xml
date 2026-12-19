@@ -5,8 +5,24 @@
 <link>https://decision-intel.shapingtomorrow.com/</link>
 <description>Daily weak-signal scans from the Shaping Tomorrow horizon. Each scan surfaces one structural development beneath the consensus narrative, with a tier-classified evidence base and a decision posture (Monitor, Prepare, or Decide).</description>
 <language>en-gb</language>
-<lastBuildDate>Fri, 18 Dec 2026 09:30:10 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:30:49 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Regulators Make Human Review the Floor for AI Decisions as Agent Budgets Leave It Out</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/ai-automation/2026-12-19-human-review-left-out-of-agent-budgets/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/ai-automation/2026-12-19-human-review-left-out-of-agent-budgets/scan.html</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+<category>Artificial Intelligence &amp; Automation</category>
+<description>European regulators are making real human review of each AI decision about a person the floor, while agent budgets leave that review out. France's CNIL wants effective review of every decision and the EDPB audits automated hiring decisions in 2027, yet human oversight is 70% to 75% of an agent's variable run cost in McKinsey's banking example and only 28% of firms put review in their AI cost models.</description>
+</item>
+<item>
+<title>California’s AI Layoff Notices Will Miss the Jobs AI Removes by Not Filling Them</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/workforce-skills-organisational-change/2026-12-19-ai-layoff-notices-miss-unfilled-jobs/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/workforce-skills-organisational-change/2026-12-19-ai-layoff-notices-miss-unfilled-jobs/scan.html</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+<category>Workforce, Skills &amp; Organisational Change</category>
+<description>California's AI layoff notices start in January but will miss most of AI's job effect, which arrives as roles left unfilled. The OECD finds AI-linked cuts run through hiring freezes (38%) more than redundancies (28%), and SB 951 leaves ended hiring to a state report due by January 2028.</description>
+</item>
 <item>
 <title>New Warehouse Robots Must Clear a National-Security Screen to Enter the US</title>
 <link>https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-12-18-warehouse-robots-security-screen/scan.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
 <category>Climate, Nature &amp; Food Systems</category>
 <description>The EU's carbon market review would cut the 2030 border charge on carbon-heavy imports by about two-fifths. A slower CBAM phase-in (a 59% factor in 2030, not 51.5%) and a lower carbon price forecast (91 euros a tonne, not 138) push the margin case for low-carbon steel, cement and aluminium later.</description>
-</item>
-<item>
-<title>Emerging Markets Move Their Capital Controls Onto the Stablecoin Ramp</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/financial-services-future-of-money/2026-11-16-capital-controls-move-to-ramp/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/financial-services-future-of-money/2026-11-16-capital-controls-move-to-ramp/scan.html</guid>
-<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
-<category>Financial Services &amp; Future of Money</category>
-<description>Emerging markets are moving capital controls onto the licensed stablecoin venue. Thailand's draft caps transfers at 5 million baht a day and bans sends to other people's wallets, Nigeria matches names and BVNs on P2P trades, and Brazil has barred stablecoins from eFX settlement abroad.</description>
-</item>
-<item>
-<title>NRC Will Credit DOE Reactor Tests Case by Case, Not as a Licence Shortcut</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/regulation-standards-policy-change/2026-11-16-doe-test-credit-case-by-case/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/regulation-standards-policy-change/2026-11-16-doe-test-credit-case-by-case/scan.html</guid>
-<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
-<category>Regulation, Standards &amp; Policy Change</category>
-<description>The NRC will credit DOE and Department of War reactor tests case by case, not as a licence shortcut. The final rule refuses any presumption of acceptance, and the five zero-power criticality runs of 2026 do not show sustained power, long-term fuel and materials performance or construction quality.</description>
 </item>
 </channel>
 </rss>

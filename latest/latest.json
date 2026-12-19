@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-18T09:39:17Z",
+  "generated": "2026-12-19T09:39:57Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "New Warehouse Robots Must Clear a National-Security Screen to Enter the US",
-      "date": "2026-12-18",
-      "topic": "Transport, Logistics & Supply Chains",
-      "topic_slug": "transport-logistics-supply-chains",
+      "title": "Regulators Make Human Review the Floor for AI Decisions as Agent Budgets Leave It Out",
+      "date": "2026-12-19",
+      "topic": "Artificial Intelligence & Automation",
+      "topic_slug": "ai-automation",
       "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-12-18-warehouse-robots-security-screen/scan.html"
+      "url": "https://decision-intel.shapingtomorrow.com/scans/ai-automation/2026-12-19-human-review-left-out-of-agent-budgets/scan.html"
     },
     "change_tracker": {
       "title": "EU liability and gig work deadlines pass with most national laws missing",

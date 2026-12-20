@@ -64,7 +64,8 @@
     "claim_strength": "verbatim",
     "verbatim_quote": "91% of Australians want to know when their personal information is used in automated decision-making",
     "verbatim_list": null,
-    "notes": "OAIC media release on commencement of the APP 1 automated decision-making transparency obligation."
+    "notes": "OAIC media release on commencement of the APP 1 automated decision-making transparency obligation. Quote provenance: host check returned NETWORK_ERROR (HTTP 403) on 20 Dec 2026; verbatim_quote confirmed present on the live page via WebFetch, 20 Dec 2026.",
+    "quote_provenance": "manually-verified"
   },
   {
     "tier": 2,
@@ -159,7 +160,8 @@
     "claim_strength": "verbatim",
     "verbatim_quote": "In August 2026, the Dutch data protection authority fined a ride-hailing company EUR 824,990,000",
     "verbatim_list": null,
-    "notes": "Law firm blog by Anne-Gabrielle Haie."
+    "notes": "Law firm blog by Anne-Gabrielle Haie. Quote provenance: host check returned NETWORK_ERROR (HTTP 403) on 20 Dec 2026; verbatim_quote confirmed present on the live page via WebFetch, 20 Dec 2026.",
+    "quote_provenance": "manually-verified"
   },
   {
     "tier": 4,

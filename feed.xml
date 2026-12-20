@@ -5,8 +5,24 @@
 <link>https://decision-intel.shapingtomorrow.com/</link>
 <description>Daily weak-signal scans from the Shaping Tomorrow horizon. Each scan surfaces one structural development beneath the consensus narrative, with a tier-classified evidence base and a decision posture (Monitor, Prepare, or Decide).</description>
 <language>en-gb</language>
-<lastBuildDate>Sat, 19 Dec 2026 09:30:49 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 09:30:38 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Skilled Worker Visas Have Retreated to London Ahead of the Spring 2027 Pay Rule Change</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-12-20-skilled-visas-retreat-to-london/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-12-20-skilled-visas-retreat-to-london/scan.html</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<category>Demographics, Migration &amp; Labour Markets</category>
+<description>UK Skilled Worker sponsorship has retreated to London, where pay clears the threshold that most regional jobs now miss. The MAC finds the non-London share fell from a 63% peak to 36% and rejects regional visas, leaving regional employers to wait on the UK-wide spring 2027 going-rate cut while the general threshold keeps tracking wages.</description>
+</item>
+<item>
+<title>England's Free Personal Care Pledge Stops at 65, Leaving Working-Age Adults on the Means Test</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/health-life-sciences-care-systems/2026-12-20-free-care-pledge-stops-at-65/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/health-life-sciences-care-systems/2026-12-20-free-care-pledge-stops-at-65/scan.html</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<category>Health, Life Sciences &amp; Care Systems</category>
+<description>England's pledged free personal care stops at 65, leaving working-age disabled adults on the means test. Nuffield research for the Casey Commission finds all four comparator countries give some support regardless of means, and Casey's final report in summer 2027 decides whether the age line holds.</description>
+</item>
 <item>
 <title>Regulators Make Human Review the Floor for AI Decisions as Agent Budgets Leave It Out</title>
 <link>https://decision-intel.shapingtomorrow.com/scans/ai-automation/2026-12-19-human-review-left-out-of-agent-budgets/scan.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
 <category>Geopolitics &amp; Economic Fragmentation</category>
 <description>Europe's planned trade tool would restrict single-market access unless a qualified majority of states objects. The Franco-German design behind the Commission's 2027 deterrence pact triggers on systemic distortions and imbalances, not proven coercion, moving the burden of blocking onto opponents.</description>
-</item>
-<item>
-<title>Britain Lets Ministers Choose Which Data Centres Connect Before Publishing the Criteria</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-11-17-ministers-pick-data-centre-connections/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-11-17-ministers-pick-data-centre-connections/scan.html</guid>
-<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
-<category>Energy &amp; Infrastructure</category>
-<description>Britain will let ministers approve which data centres get priority grid capacity before it publishes the criteria. The 28 October government response lets NESO give released and reserved capacity to sponsored strategic demand projects, while the selection rules, Ofgem's commitment fee and the post-2030 regional caps are all still to come.</description>
-</item>
-<item>
-<title>EU Carbon Review Would Cut the 2030 Border Charge on Carbon-Heavy Imports by Two-Fifths</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/climate-nature-food-systems/2026-11-17-cbam-2030-charge-cut-two-fifths/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/climate-nature-food-systems/2026-11-17-cbam-2030-charge-cut-two-fifths/scan.html</guid>
-<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
-<category>Climate, Nature &amp; Food Systems</category>
-<description>The EU's carbon market review would cut the 2030 border charge on carbon-heavy imports by about two-fifths. A slower CBAM phase-in (a 59% factor in 2030, not 51.5%) and a lower carbon price forecast (91 euros a tonne, not 138) push the margin case for low-carbon steel, cement and aluminium later.</description>
 </item>
 </channel>
 </rss>

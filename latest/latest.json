@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-19T09:39:57Z",
+  "generated": "2026-12-20T09:39:04Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "Regulators Make Human Review the Floor for AI Decisions as Agent Budgets Leave It Out",
-      "date": "2026-12-19",
-      "topic": "Artificial Intelligence & Automation",
-      "topic_slug": "ai-automation",
+      "title": "Skilled Worker Visas Have Retreated to London Ahead of the Spring 2027 Pay Rule Change",
+      "date": "2026-12-20",
+      "topic": "Demographics, Migration & Labour Markets",
+      "topic_slug": "demographics-migration-labour-markets",
       "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/ai-automation/2026-12-19-human-review-left-out-of-agent-budgets/scan.html"
+      "url": "https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-12-20-skilled-visas-retreat-to-london/scan.html"
     },
     "change_tracker": {
       "title": "EU liability and gig work deadlines pass with most national laws missing",

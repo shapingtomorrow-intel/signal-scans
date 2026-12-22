@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-21T09:39:44Z",
+  "generated": "2026-12-22T09:41:20Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "EU Liability Law Leaves Open Whether Software Updates Move Older Devices into the New Regime",
-      "date": "2026-12-21",
-      "topic": "Regulation, Standards & Policy Change",
-      "topic_slug": "regulation-standards-policy-change",
+      "title": "EU Spare-Parts Plan Writes Stock Costs Into Transmission Tariffs but Asks Distributors Only to Report",
+      "date": "2026-12-22",
+      "topic": "Energy & Infrastructure",
+      "topic_slug": "energy-infrastructure-climate-resilience",
       "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/regulation-standards-policy-change/2026-12-21-updates-may-move-devices-into-pld/scan.html"
+      "url": "https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-12-22-spare-parts-cost-route-skips-distributors/scan.html"
     },
     "change_tracker": {
       "title": "EU liability and gig work deadlines pass with most national laws missing",

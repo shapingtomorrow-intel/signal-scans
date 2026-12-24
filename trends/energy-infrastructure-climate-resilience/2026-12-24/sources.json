@@ -1,0 +1,589 @@
+[
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "16,313.3 MW UCAP below the RTO Reliability Requirement",
+  "verbatim_list": [
+   "all prices cleared at the price cap of $337.83",
+   "RPM cleared at a 7.1% Installed Reserve Margin (IRM) or 13.3 percentage points below the 20.4% target IRM",
+   "A price cap below the established VRR Curve can reduce the amount of investment, and therefore supply, in the PJM region",
+   "RTO Forecast Peak Load (MW) increased 5,963 (or a 3.6% increase)"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "pjm_bra",
+  "tier": 1,
+  "publisher": "PJM Interconnection",
+  "title": "2029/2030 Base Residual Auction Report",
+  "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
+  "publication_date": "2026-12-22",
+  "date_source": "pdf:titlepage",
+  "date_evidence": "2029/2030 Base Residual Auction Report December 22, 2026",
+  "verified_at": "2026-12-24T01:10:21Z",
+  "cluster": "PJM runs short as courts and heat test the backup plans",
+  "key_claim": "The 2029/2030 auction left PJM 16,313.3 MW below its reliability requirement, at a 7.1% installed reserve margin against a 20.4% target, with every area clearing at the $337.83 cap.",
+  "frame_summary": "The grid operator's auction report, presenting the shortfall as the product of rising forecast load, less supply offered and a price cap that can reduce investment.",
+  "signals_supported": [
+   "Capacity-market scarcity pricing"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "grandes centros de datos, con más de 10 MW de potencia eléctrica",
+  "verbatim_list": [
+   "con prioridad de desconexión",
+   "compensaciones automáticas sobre las facturas eléctricas de los centros de datos"
+  ],
+  "original_language": "es",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "moncloa",
+  "tier": 1,
+  "publisher": "La Moncloa",
+  "title": "Referencia del Consejo de Ministros: real decreto de centros de datos",
+  "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261120-referencia-rueda-de-consejo-ministros-ext.aspx",
+  "publication_date": "2026-11-20",
+  "date_source": "byline",
+  "date_evidence": "Visible date: 20.11.2026",
+  "verified_at": "2026-12-24T01:09:13Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "Spain's cabinet approved the data-centre decree on 20 November: centres above 10 MW must meet renewable and efficiency tests to get grid access, with an easier route for those that join the automatic power-reduction system with disconnection priority.",
+  "frame_summary": "The Spanish government arguing that data centres' constant demand would raise prices for everyone else, so grid access should depend on them covering that cost and offering flexibility.",
+  "signals_supported": [
+   "Curtail-first rules for large loads"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Diese haben eine Anschlussleistung von insgesamt rund 23,4 Gigawatt (GW)",
+  "verbatim_list": [
+   "überwiegend um Großbatteriespeicher (35 Angebote / 12,4 GW) und Rechenzentren (12 Angebote / 5,6 GW)",
+   "Antragsteller für insgesamt 54 Projekte Angebote erhalten",
+   "gesetzliche Regelung über Kontingentierung von bestimmten Anlagentypen"
+  ],
+  "original_language": "de",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "transnet",
+  "tier": 1,
+  "publisher": "TransnetBW",
+  "title": "Abschluss des ersten Reifegradverfahrens: ÜNB vergeben bundesweit 54 neue Netzanschlüsse für Großverbraucher",
+  "url": "https://www.transnetbw.de/de/newsroom/news/abschluss-des-ersten-reifegradverfahrens-uenb-vergeben-bundesweit-54-neue-netzanschlusse-fur-grossverbraucher",
+  "publication_date": "2026-12-01",
+  "date_source": "byline",
+  "date_evidence": "01. Dezember 2026",
+  "verified_at": "2026-12-24T01:09:17Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "Germany's four transmission operators offered 54 projects connections totalling 23.4 GW out of 156 GW requested; 35 of the offers, 12.4 GW, are batteries. They want a law setting quotas by plant type.",
+  "frame_summary": "The transmission operators arguing that maturity should decide who connects, and that a law must cap some plant types so batteries do not crowd out industry.",
+  "signals_supported": [
+   "Battery storage scaling",
+   "Large-load interconnection rules"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "nor does it mean that the Paris Agreement’s long-term threshold has been crossed",
+  "verbatim_list": [
+   "November 2026 was the first month on record with a global average temperature more than 2°C above pre-industrial levels",
+   "the largest positive monthly temperature anomaly on record for any month"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "copernicus",
+  "tier": 1,
+  "publisher": "Copernicus Climate Change Service",
+  "title": "Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels",
+  "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+  "publication_date": "2026-12-10",
+  "date_source": "byline",
+  "date_evidence": "Dateline: Bonn, 10/12/2026",
+  "verified_at": "2026-12-24T01:09:21Z",
+  "cluster": "PJM runs short as courts and heat test the backup plans",
+  "key_claim": "November 2026 averaged 2.05°C above pre-industrial levels, the largest monthly anomaly on record; this does not mean the Paris long-term threshold has been crossed.",
+  "frame_summary": "The EU climate service arguing that a strong El Niño on top of long-term warming produced a record month, while cautioning that one month is not a breach of the Paris threshold.",
+  "signals_supported": [
+   "Heat as an operating constraint"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "stop issuing Phase 2 offers with immediate effect while we deliver further reforms",
+  "verbatim_list": [
+   "parts of the post-2030 delivery pipeline across generation, storage and demand are significantly oversubscribed",
+   "publish a timetable for reform as early as possible in 2027"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "desnz",
+  "tier": 1,
+  "publisher": "UK Department for Energy Security and Net Zero",
+  "title": "Open letter on Connections Reform Gate 2 Phase 2 reset",
+  "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset",
+  "publication_date": "2026-12-18",
+  "date_source": "byline",
+  "date_evidence": "Published 18 December 2026",
+  "verified_at": "2026-12-24T01:10:44Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "Ministers told NESO and network companies to stop issuing Gate 2 Phase 2 connection offers while the queue is reset; a reform timetable is due early in 2027.",
+  "frame_summary": "UK ministers arguing that an oversubscribed post-2030 queue would force network spending customers do not need, so offers must stop until it is re-ordered.",
+  "signals_supported": [
+   "Large-load interconnection rules"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "These orders are in effect beginning on December 19, 2026, through March 18, 2027",
+  "verbatim_list": [
+   "Together, these orders are keeping more than 950 MW of coal-fired generation available"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "doe",
+  "tier": 1,
+  "publisher": "US Department of Energy",
+  "title": "Trump Administration Keeps Indiana Coal Electric Generating Units Operating to Support Grid Reliability",
+  "url": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
+  "publication_date": "2026-12-19",
+  "date_source": "byline",
+  "date_evidence": "Energy.gov December 19, 2026",
+  "verified_at": "2026-12-24T01:10:49Z",
+  "cluster": "PJM runs short as courts and heat test the backup plans",
+  "key_claim": "DOE renewed emergency orders for the Schahfer and Culley coal units in Indiana, keeping more than 950 MW available through 18 March 2027.",
+  "frame_summary": "DOE arguing that retiring dispatchable coal plants would weaken reliability in the Midwest, so its emergency orders are needed.",
+  "signals_supported": [
+   "Emergency-order reliability governance"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "creates new resilience-by-design requirements for critical energy infrastructure",
+  "verbatim_list": [
+   "Since 2022, the number of incidents involving sabotage or suspected sabotage has risen",
+   "Article 24 will create a staged approach for stockpiling of critical spare parts"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "ec",
+  "tier": 1,
+  "publisher": "European Commission (EUR-Lex)",
+  "title": "Proposal for a Regulation on strengthening energy security in the electricity and gas sectors, COM(2026) 1150",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52026PC1150",
+  "publication_date": "2026-12-02",
+  "date_source": "byline",
+  "date_evidence": "Brussels, 2.12.2026 COM(2026) 1150 final",
+  "verified_at": "2026-12-24T01:11:19Z",
+  "cluster": "Batteries set a US record and Europe plans tougher energy networks",
+  "key_claim": "The Commission proposes resilience-by-design criteria for new energy infrastructure and staged stockpiling of critical spare parts.",
+  "frame_summary": "The Commission arguing that rising sabotage and climate shocks require resilience to be designed into energy infrastructure at the planning stage.",
+  "signals_supported": [
+   "EU resilience duties for energy operators"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "ERCOT found that 234 of the 252 proposed large-load facilities in Batch Zero",
+  "verbatim_list": [
+   "ERCOT was tracking approximately 474,000 MW of large loads in its interconnection queue",
+   "the Batch Zero study itself begins in January 2027"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Read in full on the live page in the desktop browser",
+  "id": "foley",
+  "tier": 2,
+  "publisher": "Foley & Lardner",
+  "title": "Texas large loads: Batch Zero now governs transmission planning for new large loads",
+  "url": "https://www.foley.com/insights/publications/2026/12/texas-large-loads-batch-zero-now-governs-transmission-planning-for-new-large-loads/",
+  "publication_date": "2026-12-16",
+  "date_source": "byline",
+  "date_evidence": "ENERGY CURRENT December 16, 2026",
+  "verified_at": "2026-12-24T08:52:41Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "234 of 252 projects qualified for ERCOT's Batch Zero, 18 were disqualified, and qualifying is not approval to connect; the study begins in January 2027.",
+  "frame_summary": "A law-firm analysis arguing that Texas now decides large-load connection and the transmission to serve it through one batch process, and that passing the eligibility check is not permission to connect.",
+  "signals_supported": [
+   "Data-centre load verification"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "data center owners and operators must pay both the costs of existing transmission facilities",
+  "verbatim_list": [
+   "On Thursday, December 3, the President signed the Bipartisan American Affordability and Jobs Act of 2026",
+   "Also within 90 days of enactment, FERC must issue a notice of proposed rulemaking"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "orrick",
+  "tier": 2,
+  "publisher": "Orrick",
+  "title": "The President Signs Law to Speed Transmission Development, Shift Data Center Costs, Streamline Environmental Permitting and Foster Project Certainty",
+  "url": "https://www.orrick.com/en/Insights/2026/12/The-President-Signs-Law-to-Speed-Transmission-Development",
+  "publication_date": "2026-12-07",
+  "date_source": "byline",
+  "date_evidence": "20 minute read | December.07.2026",
+  "verified_at": "2026-12-24T01:09:39Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "A federal law signed on 3 December makes data centres pay for existing transmission and the upgrades they need; FERC must propose rules within 90 days.",
+  "frame_summary": "A law-firm analysis arguing the Act moves grid costs onto data centres and speeds permitting, with much depending on FERC and agency rules still to come.",
+  "signals_supported": [
+   "Ratepayer cost-allocation politics"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "It does not, however, prohibit DOE from issuing further Section 202(c) orders",
+  "verbatim_list": [
+   "The government may still seek Supreme Court review by petitioning for a writ of certiorari"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "sidley",
+  "tier": 2,
+  "publisher": "Sidley Austin",
+  "title": "D.C. Circuit Won’t Revisit Decision Condemning DOE’s Use of 202(c) Emergency Orders",
+  "url": "https://energyinfrastructurepulse.sidley.com/2026/12/07/d-c-circuit-wont-revisit-decision-condemning-does-use-of-202c-emergency-orders/",
+  "publication_date": "2026-12-07",
+  "date_source": "byline",
+  "date_evidence": "December 7, 2026",
+  "verified_at": "2026-12-24T01:09:44Z",
+  "cluster": "PJM runs short as courts and heat test the backup plans",
+  "key_claim": "The D.C. Circuit declined on 4 December to reconsider its ruling that DOE exceeded its emergency authority; DOE is not barred from issuing further orders.",
+  "frame_summary": "A law-firm note arguing the ruling confines emergency power to a last resort rather than a substitute for resource planning, yet leaves DOE free to keep issuing orders.",
+  "signals_supported": [
+   "Emergency-order reliability governance"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "installed a record 6.7 GW of battery energy storage systems in Q3 2026",
+  "verbatim_list": [
+   "account for roughly 25% of the U.S. energy storage forecast",
+   "Strong Q3 performance has driven an 18% upward revision to the 2026 annual installation forecast"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "woodmac",
+  "tier": 2,
+  "publisher": "Wood Mackenzie",
+  "title": "U.S. energy storage market posts another record quarter with 6.7 GW of installations",
+  "url": "https://www.woodmac.com/press-releases/u.s.-energy-storage-market-posts-another-record-quarter-with-62.7-gw-of-installations",
+  "publication_date": "2026-12-15",
+  "date_source": "byline",
+  "date_evidence": "15 December 2026",
+  "verified_at": "2026-12-24T01:10:58Z",
+  "cluster": "Batteries set a US record and Europe plans tougher energy networks",
+  "key_claim": "The US installed a record 6.7 GW of battery storage in Q3 2026; the 2026 forecast rises 18% and data centres account for about a quarter of the forecast.",
+  "frame_summary": "Wood Mackenzie and the industry association arguing that storage is being built at scale to serve large-load growth, with public opposition and connection queues as the drag.",
+  "signals_supported": [
+   "Battery storage scaling"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "The Commission has proposed a shift from crisis response to resilience",
+  "verbatim_list": [
+   "Parliament and Council should close three gaps"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "eies",
+  "tier": 2,
+  "publisher": "European Initiative for Energy Security",
+  "title": "EU Energy Security Framework: From supply security to system resilience",
+  "url": "https://www.secureenergyeurope.org/insights/energy-security-framework-response",
+  "publication_date": "2026-12-08",
+  "date_source": "byline",
+  "date_evidence": "8 December 2026",
+  "verified_at": "2026-12-24T01:10:53Z",
+  "cluster": "Batteries set a US record and Europe plans tougher energy networks",
+  "key_claim": "EIES welcomes the shift to resilience but says storage, grid-connected devices and EU-NATO cooperation remain at the margins of the proposal.",
+  "frame_summary": "A think-tank arguing the Commission's shift from crisis response to resilience is right, but the text leaves gaps Parliament and Council should close.",
+  "signals_supported": [
+   "EU resilience duties for energy operators"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "The Commission intends to take up a final order at its January 28, 2027 public meeting",
+  "verbatim_list": [
+   "The proposal is premised on FERC approving IRAS as filed",
+   "loss-of-load criterion will not be met in any year through 2030"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Read in full on the live page in the desktop browser",
+  "id": "hms",
+  "tier": 3,
+  "publisher": "HMS Renewable Energy",
+  "title": "PUC Proposes to Put Data Centers First in Line for Curtailment",
+  "url": "https://renewableenergylawfirm.com/2026/10/20/puc-proposes-to-put-data-centers-first-in-line-for-curtailment/",
+  "publication_date": "2026-10-20",
+  "date_source": "byline",
+  "date_evidence": "by Todd Stewart | Oct 20, 2026 | Blog, Firm News and Events",
+  "verified_at": "2026-12-24T08:52:17Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "Pennsylvania's tentative order would curtail large computational loads ahead of other customers; it is premised on FERC approving PJM's interim service, and a final order is due at the 28 January 2027 meeting.",
+  "frame_summary": "A law-firm blog arguing the order would make data centres the first customers cut, while its key terms, scope and dependence on FERC approval remain open.",
+  "signals_supported": [
+   "Curtail-first rules for large loads"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "most recent capacity auction fell 16 GW short of meeting its reliability requirement",
+  "verbatim_list": [
+   "Without the price cap, PJM estimated the clearing price would have been $594/MW-day",
+   "On the supply side, the auction cleared about 7 GW less supply than in the previous auction, Bresler said"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "ud_pjm",
+  "tier": 3,
+  "publisher": "Utility Dive",
+  "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+  "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+  "publication_date": "2026-12-23",
+  "date_source": "byline",
+  "date_evidence": "Published Dec. 23, 2026",
+  "verified_at": "2026-12-24T01:08:52Z",
+  "cluster": "PJM runs short as courts and heat test the backup plans",
+  "key_claim": "The auction fell 16 GW short, more than double each of the last two shortfalls; supply cleared was about 7 GW lower and PJM plans a backstop auction in March if FERC authorises it.",
+  "frame_summary": "Trade reporting that the size of the gap surprised analysts, with PJM blaming demand growing faster than infrastructure and generators and advocates disputing the remedy.",
+  "signals_supported": [
+   "Capacity-market scarcity pricing"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "85% of their contracted peak demand for a minimum of 15 years",
+  "verbatim_list": [
+   "from 4 coincident peaks to 12 coincident peaks"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "ud_tex",
+  "tier": 3,
+  "publisher": "Utility Dive",
+  "title": "Texas to require large loads to pay transmission costs based on 85% of peak demand",
+  "url": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
+  "publication_date": "2026-12-21",
+  "date_source": "byline",
+  "date_evidence": "Monday, December 21, 2026 (licensed republication of the Utility Dive article on Yahoo News, where it was read)",
+  "verified_at": "2026-12-24T01:11:03Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "Texas regulators approved a rule making large loads pay transmission charges on at least 85% of contracted peak demand for at least 15 years.",
+  "frame_summary": "Trade reporting that Texas commissioners see the minimum bill as an imperfect first step to protect other ratepayers without deterring investment.",
+  "signals_supported": [
+   "Ratepayer cost-allocation politics"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "States have a crucial role to play in this challenge by designating which retail customers must be curtailed",
+  "verbatim_list": [
+   "intrude on state jurisdiction over retail rates"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "ud_iras",
+  "tier": 3,
+  "publisher": "Utility Dive",
+  "title": "FERC rejects most of PJM’s large load interconnection plan",
+  "url": "https://www.utilitydive.com/news/ferc-pjm-large-load-interconnection-iras-byonc/832716/",
+  "publication_date": "2026-10-12",
+  "date_source": "byline",
+  "date_evidence": "Published Oct. 12, 2026",
+  "verified_at": "2026-12-24T01:11:36Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "FERC rejected PJM's plan to curtail new large loads that lack their own capacity, saying it intrudes on state authority over retail rates, and left the choice of who is cut to the states.",
+  "frame_summary": "Trade reporting of FERC's view that deciding which retail customers are cut first belongs to states, not the grid operator.",
+  "signals_supported": [
+   "Curtail-first rules for large loads"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "for up to seven years while they wait for firm service",
+  "verbatim_list": [
+   "In June, federal regulators approved SPP’s conditional high impact large load service, or CHILLS"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "chills",
+  "tier": 3,
+  "publisher": "Latitude Media",
+  "title": "CHILLS teaches data centers to keep their flexibility private",
+  "url": "https://www.latitudemedia.com/news/chills-teaches-data-centers-to-keep-their-flexibility-private/",
+  "publication_date": "2026-11-12",
+  "date_source": "byline",
+  "date_evidence": "November 12, 2026",
+  "verified_at": "2026-12-24T01:11:07Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "Federal regulators approved SPP's curtailable large-load service in June 2026, for up to seven years while loads wait for firm service; the author argues it will push flexibility into private deals.",
+  "frame_summary": "A commentary arguing that uncapped curtailment terms will push data centres to sell flexibility privately rather than to the grid.",
+  "signals_supported": [
+   "Large-load interconnection rules"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "approximately 2.9 GW of demand initially transferred to backup generation",
+  "verbatim_list": [
+   "dated Nov. 16 and filed Nov. 17, seeks approval of three foundational reliability standards"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "power",
+  "tier": 3,
+  "publisher": "POWER Magazine",
+  "title": "NERC, PJM Advance Computational Load Reliability Requirements as Large-Load Transfers Raise Stability Concerns",
+  "url": "https://www.powermag.com/nerc-pjm-advance-computational-load-reliability-requirements-as-large-load-transfers-raise-stability-concerns/",
+  "publication_date": "2026-12-02",
+  "date_source": "byline",
+  "date_evidence": "Wednesday, December 2, 2026",
+  "verified_at": "2026-12-24T01:11:39Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "NERC filed three reliability standards for computational loads at FERC on 17 November, after about 2.9 GW of data-centre demand switched to backup in one July event.",
+  "frame_summary": "Trade reporting that sudden data-centre load transfers have become a stability risk that voluntary measures do not cover.",
+  "signals_supported": [
+   "Large-load interconnection rules",
+   "AI data-centre electricity demand"
+  ]
+ },
+ {
+  "topic": "Energy, Infrastructure and Climate Resilience",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "data center electricity consumption set to double to 1,000 terawatt-hours by 2030",
+  "verbatim_list": [
+   "Global electricity consumption by data centers grew 17% in 2025",
+   "prospective data center capacity already far exceeds current total peak grid loads"
+  ],
+  "original_language": "en",
+  "date_age_band": "0-3m",
+  "verified_at_note": "Batch-window time in reading order; the fetch tool reports no per-page completion time",
+  "id": "spg",
+  "tier": 3,
+  "publisher": "S&P Global Energy",
+  "title": "AI boom set to double data center power demand by 2030: IEA",
+  "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/111926-ai-boom-set-to-double-data-center-power-demand-by-2030-iea",
+  "publication_date": "2026-11-19",
+  "date_source": "byline",
+  "date_evidence": "November 19, 2026",
+  "verified_at": "2026-12-24T01:11:16Z",
+  "cluster": "Data centres must pay for the grid as governments reset the queue",
+  "key_claim": "The IEA expects data-centre electricity use to double to 1,000 TWh by 2030 after 17% growth in 2025, with prospective capacity exceeding peak grid load in several places.",
+  "frame_summary": "Trade reporting of the IEA's argument that data-centre growth is outrunning grids and pushing developers towards new gas plants.",
+  "signals_supported": [
+   "AI data-centre electricity demand"
+  ]
+ }
+]

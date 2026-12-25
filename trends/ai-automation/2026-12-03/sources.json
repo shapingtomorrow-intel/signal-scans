@@ -86,8 +86,9 @@
   "paywalled": false,
   "treat_directionally": false,
   "claim_strength": "verbatim",
-  "verbatim_quote": "Advanced computing–related debt issuance rose to more than $680 billion by October 2026, about a fivefold increase from $130 billion in all of 2023 (figure A).",
+  "verbatim_quote": "debt issuance rose to more than $680 billion by October 2026",
   "verbatim_list": [
+   "Advanced computing–related debt issuance rose to more than $680 billion by October 2026, about a fivefold increase from $130 billion in all of 2023 (figure A)",
    "The complex interlinkages among firms engaged in the data center buildout, public credit markets, private lenders, and special purpose financing vehicles create vulnerabilities that necessitate close monitoring."
   ],
   "original_language": "en",

@@ -18,7 +18,7 @@
   "verified_at": "2026-11-05T01:10:32Z",
   "key_claim": "The IMF says hyperscalers are borrowing more and investors are leveraging into AI stocks, so faltering AI investment or profitability could trigger a correction in AI-linked assets.",
   "frame_summary": "Argues that faltering AI investment or profitability could trigger a correction in AI-linked assets, amplified by leverage, circular financing and rising bond yields.",
-  "verbatim_quote": "Hyperscalers are borrowing more; investors have been leveraging to invest in AI stocks.",
+  "verbatim_quote": "investors have been leveraging to invest in AI stocks",
   "cluster": "Safeguards lag capability and capital",
   "signals_supported": [
    "ai-financing-bubble-repricing",
@@ -128,7 +128,7 @@
   "verified_at": "2026-11-05T01:10:37Z",
   "key_claim": "The order sets up a voluntary framework giving government access to covered frontier models for up to 30 days before release to other trusted partners.",
   "frame_summary": "Presents pre-release government access to frontier models as a security and innovation measure run through voluntary industry collaboration.",
-  "verbatim_quote": "for a period of up to 30 days before they plan to release such models to other trusted partners.",
+  "verbatim_quote": "for a period of up to 30 days before they plan to release such models to other trusted partners",
   "cluster": "Access politics shapes who oversees frontier models",
   "signals_supported": [
    "us-frontier-review-access-control"

@@ -5,8 +5,16 @@
 <link>https://decision-intel.shapingtomorrow.com/</link>
 <description>Daily weak-signal scans from the Shaping Tomorrow horizon. Each scan surfaces one structural development beneath the consensus narrative, with a tier-classified evidence base and a decision posture (Monitor, Prepare, or Decide).</description>
 <language>en-gb</language>
-<lastBuildDate>Thu, 24 Dec 2026 09:30:13 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 10:47:01 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>UK Cuts Near-Term E-Fuel Quotas While Brussels Keeps Its Aviation Fuel Targets</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-12-25-saf-mandates-bend-to-supply/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-12-25-saf-mandates-bend-to-supply/scan.html</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<category>Transport, Logistics &amp; Supply Chains</category>
+<description>The UK and EU are keeping their long-term aviation fuel targets while treating supply as the constraint. The UK cut advanced-fuel obligations for 2028-31 to 25% of scheduled levels, Brussels opened a targeted revision that keeps its targets, and state auctions are being funded to get e-SAF plants built.</description>
+</item>
 <item>
 <title>Shell Capacity May Outrun Demand While Buyers Still Cannot Say What They Need</title>
 <link>https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-12-23-shell-capacity-outruns-settled-need/scan.html</link>
@@ -352,6 +360,14 @@
 <description>UK employers have budgeted 3% pay rises for 2027 before inflation peaks near 5%, so spring settlements will mostly cut real pay. The Bank of England raised Bank Rate to 4% and named 2027 wage demands as the risk it is watching, which makes the pay round the test for further rate rises.</description>
 </item>
 <item>
+<title>Rotterdam Sheds a Fifth of Its Transshipment as Its Deep-Sea Terminals Hit Capacity Limits</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-11-27-quay-capacity-rations-cargo/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/transport-logistics-supply-chains/2026-11-27-quay-capacity-rations-cargo/scan.html</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<category>Transport, Logistics &amp; Supply Chains</category>
+<description>Rotterdam shed 20% of its transshipment in nine months and blames capacity limits at its deep-sea terminals, while Drewry and Sea-Intelligence blame carrier schedules and network changes. Yards at Rotterdam and Antwerp regularly run above 90% utilisation, so a 2027 ship surplus may not restore reliability and contracts should price port risk even as rates fall.</description>
+</item>
+<item>
 <title>Canada's Defence Bank Signs With a Fifth of Its Capital and No Other G7 Shareholder</title>
 <link>https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-11-25-defence-bank-short-of-capital/scan.html</link>
 <guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-11-25-defence-bank-short-of-capital/scan.html</guid>
@@ -390,22 +406,6 @@
 <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
 <category>Financial Services &amp; Future of Money</category>
 <description>The long end of euro area government debt is losing its natural buyers as the ECB steps back and Dutch pension funds cut long hedges. The ECB names short-end non-banks, flightier foreign investors and leveraged hedge funds as the replacements, while about two-thirds of Dutch funds move to the new contract by 1 January 2027.</description>
-</item>
-<item>
-<title>A White House Definition of Super Intelligence Could Rewrite the Scope of US AI Law</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/regulation-standards-policy-change/2026-11-23-si-definition-could-replace-ai/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/regulation-standards-policy-change/2026-11-23-si-definition-could-replace-ai/scan.html</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-<category>Regulation, Standards &amp; Policy Change</category>
-<description>The US rename of AI as super intelligence could become a new legal definition that moves the scope of federal AI law. Executive Order 14434 asks for legislative language that may modify, expand or supersede the statutory AI definition, while contracts, state laws and compliance systems still use AI.</description>
-</item>
-<item>
-<title>UK Settlement Will Free Most Overseas Care Workers to Leave the Sector From 2027</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-11-22-settled-care-workers-free-to-leave/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-11-22-settled-care-workers-free-to-leave/scan.html</guid>
-<pubDate>Sun, 22 Nov 2026 08:00:00 +0000</pubDate>
-<category>Demographics, Migration &amp; Labour Markets</category>
-<description>Settlement will free most of the UK's pre-2025 overseas care workers to leave the care sector from 2027. The Home Office keeps a five-year route for about 146,000 of 196,000 care workers, ending their sponsor tie while overseas recruitment stays closed and care pay sits near the minimum wage.</description>
 </item>
 </channel>
 </rss>

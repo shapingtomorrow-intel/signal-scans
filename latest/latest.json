@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-26T09:39:43Z",
+  "generated": "2026-12-27T09:39:18Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "Germany’s Partial Sick Notes Let Employers Block a Return by Not Answering",
-      "date": "2026-12-26",
-      "topic": "Workforce, Skills & Organisational Change",
-      "topic_slug": "workforce-skills-organisational-change",
+      "title": "Big US States Shrink as Immigration Stops Covering Their Losses to Other States",
+      "date": "2026-12-27",
+      "topic": "Demographics, Migration & Labour Markets",
+      "topic_slug": "demographics-migration-labour-markets",
       "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/workforce-skills-organisational-change/2026-12-26-sick-note-silence-means-no/scan.html"
+      "url": "https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-12-27-immigration-stops-covering-state-losses/scan.html"
     },
     "change_tracker": {
       "title": "EU carbon market reform stalls as the border levy widens and forest rules begin",

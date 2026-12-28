@@ -5,7 +5,7 @@
 <link>https://decision-intel.shapingtomorrow.com/trends/</link>
 <description>Momentum scans from the Shaping Tomorrow horizon. Each Change Tracker reads across the recent evidence on one topic, labelling the signals beneath it as Accelerating, Stable or Fading, and surfacing the wild cards worth watching.</description>
 <language>en-gb</language>
-<lastBuildDate>Sun, 27 Dec 2026 09:38:30 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 09:38:40 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/trends/feed.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>EU carbon market reform stalls as the border levy widens and forest rules begin</title>
@@ -46,6 +46,14 @@
 <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
 <category>Health, Life Sciences and Care Systems</category>
 <description>Seventh Change Tracker on Health, Life Sciences and Care Systems. Nine signals: 5 Accelerating (Bundibugyo Ebola emergency, US measles elimination lost, global health financing retrenchment, EU Critical Medicines Act, UK social care workforce reform), 4 Stable (US vaccine-policy disruption, US pharma tariffs and MFN pricing, pathogen access as bilateral leverage, UK national care service plan). Medicare GLP-1 access expansion left the register and the measles signal was...</description>
+</item>
+<item>
+<title>UK net migration more than halves and the US jobs bar falls toward zero</title>
+<link>https://decision-intel.shapingtomorrow.com/trends/demographics-migration-labour-markets/2026-12-10/tracker.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/trends/demographics-migration-labour-markets/2026-12-10/tracker.html</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<category>Demographics, Migration and Labour Markets</category>
+<description>Seventh Change Tracker on Demographics, Migration and Labour Markets. Ten signals: 3 Accelerating (US net migration, European migration restriction, breakeven hiring), 6 Stable (care and health workforce shortage, below-replacement fertility, working-age contraction and ageing, temporary residents moved to permanent status, Asian economies opening to foreign labour, regularised residents in Spain), 1 Fading (six-figure fee on skilled entry). One signal is new (regularised...</description>
 </item>
 <item>
 <title>Shipping's carbon price slips to late 2027 as December rates bounce</title>
@@ -398,14 +406,6 @@
 <pubDate>Fri, 07 Aug 2026 08:00:00 +0000</pubDate>
 <category>Geopolitics and Economic Fragmentation</category>
 <description>Third cycle. The EU's 21st Russia package, adopted 23 July 2026, carried 218 designations, the largest round in four years, froze the oil price cap at USD 44.10 and created the first third-country ban tool for crypto-asset services, so a new signal enters the register for extraterritorial enforcement reaching third countries. The Section 122 surcharge lapsed on 24 July and Section 301 forced-labour duties of 10 to 12.5 percent took effect across 60 economies the same day...</description>
-</item>
-<item>
-<title>Supervisors arrive as AI capex outruns cash flow; deregulation stalls</title>
-<link>https://decision-intel.shapingtomorrow.com/trends/ai-automation/2026-08-06/tracker.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/trends/ai-automation/2026-08-06/tracker.html</guid>
-<pubDate>Thu, 06 Aug 2026 08:00:00 +0000</pubDate>
-<category>Artificial Intelligence and Automation</category>
-<description>Third cycle. Within one month the Bank of England, the ESRB, ECB Banking Supervision and the FSB each converted AI from market commentary into supervised risk, and frontier-model cyber offence entered the register as a new accelerating signal. Capital expenditure re-accelerated as second-quarter results showed the cost landing unevenly across hyperscalers. The deregulatory thread cooled on both sides of the Atlantic: the AI Act simplification is settled law with Article 50...</description>
 </item>
 </channel>
 </rss>

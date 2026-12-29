@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T09:47:30Z",
+  "generated": "2026-12-29T10:13:02Z",
   "source": "https://decision-intel.shapingtomorrow.com/topics/feed.json",
   "topics": [
     {
@@ -14,9 +14,17 @@
         "scan": "2026-12-26",
         "tracker": "2026-12-03",
         "di": "2026-12-30",
-        "cc": "2026-10-27"
+        "cc": "2026-12-31"
       },
       "history": [
+        {
+          "date": "2026-12-31",
+          "kind": "cross_cutter",
+          "type": "Action Triggers",
+          "title": "Firms That Cannot Show Their AI Agents Are Controlled Will Pay for Their Mistakes in 2027",
+          "summary": "Courts, insurers and regulators are starting to decide who pays when AI agents go wrong, and they ask for evidence most firms do not keep.",
+          "posture": ""
+        },
         {
           "date": "2026-12-30",
           "kind": "brief",

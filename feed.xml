@@ -5,8 +5,24 @@
 <link>https://decision-intel.shapingtomorrow.com/</link>
 <description>Daily weak-signal scans from the Shaping Tomorrow horizon. Each scan surfaces one structural development beneath the consensus narrative, with a tier-classified evidence base and a decision posture (Monitor, Prepare, or Decide).</description>
 <language>en-gb</language>
-<lastBuildDate>Tue, 29 Dec 2026 09:30:07 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 09:30:08 +0000</lastBuildDate>
 <atom:link href="https://decision-intel.shapingtomorrow.com/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>UK Defence Buying Arm Says It Will Not Approve Programmes It Cannot Staff</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-12-30-uk-arms-buyer-short-of-staff/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-12-30-uk-arms-buyer-short-of-staff/scan.html</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<category>Defence, Security &amp; Resilience</category>
+<description>The UK's defence buying arm says it will not approve programmes it lacks the resource to run, and it is still shrinking. It was about 18% short of capacity in June 2026 and plans 1,600 more reductions by 2030, so a named buying team is becoming as important as a budget line.</description>
+</item>
+<item>
+<title>Singapore's Newer Supply Pledges Promise Only to Try Not to Ban Exports in a Shortage</title>
+<link>https://decision-intel.shapingtomorrow.com/scans/geopolitics-economic-fragmentation/2026-12-30-supply-pledges-promise-effort-only/scan.html</link>
+<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/geopolitics-economic-fragmentation/2026-12-30-supply-pledges-promise-effort-only/scan.html</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<category>Geopolitics &amp; Economic Fragmentation</category>
+<description>Singapore's newer supply pledges only promise to try not to ban exports in a shortage. New Zealand's agreement waives shortage export bans on listed goods, though other exits remain, while the Australian and Canadian texts use best endeavours.</description>
+</item>
 <item>
 <title>Australia Defers Its Storage Contract Scheme as Batteries Cut the Prices They Earn</title>
 <link>https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-12-29-storage-contracts-deferred-as-prices-fall/scan.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
 <category>Regulation, Standards &amp; Policy Change</category>
 <description>The Digital Fairness Act would move the largest EU consumer cases from national authorities to the Commission. The companion enforcement reform lets it act where two thirds of Member States are hit and fine up to 6% of worldwide turnover.</description>
-</item>
-<item>
-<title>The UK's Forecast Migration Rebound Rests on a British Outflow Not Measured Since March 2025</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-11-29-migration-rebound-on-unmeasured-outflow/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/demographics-migration-labour-markets/2026-11-29-migration-rebound-on-unmeasured-outflow/scan.html</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
-<category>Demographics, Migration &amp; Labour Markets</category>
-<description>The OBR's forecast rebound in UK net migration rests mainly on a British outflow the ONS has not measured since March 2025. Net migration came in at 77,000 against the OBR's 120,000 for the same year, while its path to 230,000 by mid-2031 assumes British and EU outflows ease.</description>
-</item>
-<item>
-<title>FDA Rejects a China-Led Cancer Trial as Inapplicable to US Patients, and Publishes Why</title>
-<link>https://decision-intel.shapingtomorrow.com/scans/health-life-sciences-care-systems/2026-11-29-china-heavy-trial-needs-us-patients/scan.html</link>
-<guid isPermaLink="true">https://decision-intel.shapingtomorrow.com/scans/health-life-sciences-care-systems/2026-11-29-china-heavy-trial-needs-us-patients/scan.html</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
-<category>Health, Life Sciences &amp; Care Systems</category>
-<description>The FDA has made where trial events occurred a published ground for refusing a China-led cancer drug. Its ivonescimab letter says 93% of PFS events came from China-enrolled patients and asks for a new multiregional trial, a ground the sponsor's own release left out.</description>
 </item>
 </channel>
 </rss>

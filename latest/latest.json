@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-29T09:42:17Z",
+  "generated": "2026-12-30T09:38:03Z",
   "note": "Stable redirect URLs live at /latest/<type>/. This manifest mirrors their current targets.",
   "latest": {
     "signal_scan": {
-      "title": "Australia Defers Its Storage Contract Scheme as Batteries Cut the Prices They Earn",
-      "date": "2026-12-29",
-      "topic": "Energy & Infrastructure",
-      "topic_slug": "energy-infrastructure-climate-resilience",
+      "title": "UK Defence Buying Arm Says It Will Not Approve Programmes It Cannot Staff",
+      "date": "2026-12-30",
+      "topic": "Defence, Security & Resilience",
+      "topic_slug": "defence-security-resilience",
       "posture": "Prepare",
-      "url": "https://decision-intel.shapingtomorrow.com/scans/energy-infrastructure-climate-resilience/2026-12-29-storage-contracts-deferred-as-prices-fall/scan.html"
+      "url": "https://decision-intel.shapingtomorrow.com/scans/defence-security-resilience/2026-12-30-uk-arms-buyer-short-of-staff/scan.html"
     },
     "change_tracker": {
       "title": "EU carbon market reform stalls as the border levy widens and forest rules begin",
@@ -19,21 +19,21 @@
       "url": "https://decision-intel.shapingtomorrow.com/trends/climate-nature-food-systems/2026-12-25/tracker.html"
     },
     "decision_intelligence": {
-      "title": "Cheaper Sea Freight Will Not Mean Cheaper Deliveries in 2027",
-      "date": "2026-12-22",
-      "topic": "Transport, Logistics & Supply Chains",
-      "topic_slug": "transport-logistics-supply-chains",
+      "title": "The Bill for AI Comes Due in 2027",
+      "date": "2026-12-30",
+      "topic": "AI & Automation",
+      "topic_slug": "ai-automation",
       "posture": "",
-      "company": "Transport, Logistics & Supply Chains",
-      "url": "https://decision-intel.shapingtomorrow.com/si/cheaper-sea-freight-will-not-mean-cheaper-deliveries-in-2027/"
+      "company": "Shaping Tomorrow (sample / marketing publication)",
+      "url": "https://decision-intel.shapingtomorrow.com/si/the-bill-for-ai-comes-due-in-2027/"
     },
     "action_triggers": {
-      "title": "Short Freight Contracts Will Pay in 2027 as Ships Pile Up and Land Costs Climb",
-      "date": "2026-12-23",
-      "topic": "Transport, Logistics & Supply Chains",
-      "topic_slug": "transport-logistics-supply-chains",
+      "title": "Firms That Cannot Show Their AI Agents Are Controlled Will Pay for Their Mistakes in 2027",
+      "date": "2026-12-31",
+      "topic": "AI & Automation",
+      "topic_slug": "ai-automation",
       "posture": "",
-      "url": "https://decision-intel.shapingtomorrow.com/si/sample-transport-logistics-cross-cutter-2026-12-23/"
+      "url": "https://decision-intel.shapingtomorrow.com/si/shaping-tomorrow-sample-ai-automation-cross-cutter-2026-12-31/"
     }
   }
 }

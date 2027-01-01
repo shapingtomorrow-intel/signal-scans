@@ -4,7 +4,7 @@
     "tier": 1,
     "publisher": "US Bureau of Labor Statistics",
     "title": "The Employment Situation, August 2026",
-    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+    "url": "https://www.bls.gov/news.release/archives/empsit_09042026.htm",
     "publication_date": "2026-09-04",
     "date_source": "byline",
     "date_evidence": "Transmission of material in this news release is embargoed until USDL-26-1435 8:30 a.m. (ET) Friday, September 4, 2026",
@@ -28,7 +28,8 @@
       "The labor force participation rate edged up to 61.6 percent in August but is down by 0.5 percentage point since January.",
       "Employment in health care continued to trend up in August (+13,000) but at a slower pace than the average monthly gain over the prior 12 months (+32,000).",
       "The unemployment rate was unchanged at 4.1 percent in August, and the number of unemployed people changed little at 7.0 million."
-    ]
+    ],
+    "notes": "Link moved on 1 January 2027 from the agency's current-release page, which each new monthly release overwrites, to its permanent archive page for this release. Wording confirmed on a stored copy of the archive page; the page did not load in the desktop browser."
   },
   {
     "topic": "Demographics, Migration and Labour Markets",

@@ -1,0 +1,553 @@
+[
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 1,
+  "publisher": "Office of the President of the Republic of Finland",
+  "title": "President Stubb in telephone conversation with President Putin",
+  "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/",
+  "publication_date": "2026-12-28",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-12-28T15:35:00+00:00\">",
+  "verified_at": "2027-01-01T01:26:11Z",
+  "date_age_band": "0-3m",
+  "key_claim": "A Russian cruise missile crossed Finland's eastern border and was shot down by the Finnish Air Force on 23 December; Putin acknowledged it was Russian and blamed a technical malfunction.",
+  "frame_summary": "Presents the incident as dangerous and Russia's responsibility, demands a full account and insists it must not happen again.",
+  "signals_supported": [
+   "Counter-drone defence and airspace incursions"
+  ],
+  "cluster": "Missiles and drones reach allied ground and nearby shipping (Evolving Risk)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "President Putin acknowledged that it was a Russian missile that had entered Finnish airspace due to a technical malfunction",
+  "verbatim_list": [
+   "shot down by the Finnish Air Force in North Ostrobothnia on Wednesday 23 December"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": "The Finnish police release identifying the missile as a Kh-101 sits behind a bot check that the desktop browser did not pass, so the President's office is cited instead."
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 3,
+  "publisher": "Kyiv Independent",
+  "title": "Russian drone violates Polish airspace before crashing, officials say",
+  "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+  "publication_date": "2026-12-26",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-12-26T20:18:39.000Z\">",
+  "verified_at": "2027-01-01T01:26:24Z",
+  "date_age_band": "0-3m",
+  "key_claim": "A Russian drone entered Polish airspace on 26 December and crashed near Hrubieszow; three Russian missiles had crashed into Poland on 20 November.",
+  "frame_summary": "Argues Russia has increased its violations of NATO airspace in recent months as its war in Ukraine stalls.",
+  "signals_supported": [
+   "Counter-drone defence and airspace incursions"
+  ],
+  "cluster": "Missiles and drones reach allied ground and nearby shipping (Evolving Risk)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Russia has increased its violations of NATO airspace in recent months",
+  "verbatim_list": [
+   "on Nov. 20, three Russian missiles crashed into Poland"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 3,
+  "publisher": "Al-Monitor",
+  "title": "Three Black Sea ships struck by drones, Romania says",
+  "url": "https://www.al-monitor.com/originals/2026/12/three-black-sea-ships-struck-drones-romania-says",
+  "publication_date": "2026-12-18",
+  "date_source": "byline",
+  "date_evidence": "By Luiza Ilie, Dec 18, 2026; BUCHAREST, Dec 18 (Reuters)",
+  "verified_at": "2027-01-01T01:26:30Z",
+  "date_age_band": "0-3m",
+  "key_claim": "Two merchant ships were struck by drones inside Romania's territorial waters on 18 December and a third just outside; 18 ships have been struck since October.",
+  "frame_summary": "Frames the strikes as an escalating maritime conflict that raises security concerns for NATO's Black Sea states.",
+  "signals_supported": [
+   "Counter-drone defence and airspace incursions",
+   "Hybrid threats, sabotage and resilience rules"
+  ],
+  "cluster": "Missiles and drones reach allied ground and nearby shipping (Evolving Risk)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Most of the 18 ships struck since October were either anchored near or heading towards the Sulina Canal",
+  "verbatim_list": [
+   "Two more merchant vessels were struck by drones in Romania's territorial waters in the Black Sea late on Friday",
+   "they had thwarted multiple Russian-coordinated sabotage attempts since late November"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": "Reuters report carried by Al-Monitor."
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 1,
+  "publisher": "European External Action Service",
+  "title": "European Council conclusions on Ukraine",
+  "url": "https://www.eeas.europa.eu/delegations/ukraine/european-council-conclusions-ukraine-0_en",
+  "publication_date": "2026-12-17",
+  "date_source": "byline",
+  "date_evidence": "Visible dateline: 17.12.2026 Press and information team of the Delegation to UKRAINE",
+  "verified_at": "2027-01-01T01:26:36Z",
+  "date_age_band": "0-3m",
+  "key_claim": "EU leaders condemned intensified Russian hybrid threats, sabotage and airspace violations and attacks on shipping near Romanian and Bulgarian waters.",
+  "frame_summary": "Argues Russia's hybrid campaign against the EU is intensifying and that more must be done to prevent, deter and respond to it.",
+  "signals_supported": [
+   "Hybrid threats, sabotage and resilience rules",
+   "Air defence procurement for Ukraine and Europe"
+  ],
+  "cluster": "Missiles and drones reach allied ground and nearby shipping (Evolving Risk)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "intensified and systematic hybrid threats and hostile actions against the European Union and its Member States",
+  "verbatim_list": [
+   "calls for additional efforts to prevent, deter and respond to such actions"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": "Text of the 16 December European Council conclusions; the Council's own site has returned 403 to the host check before, so the EU's external service copy is cited."
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 3,
+  "publisher": "The Defense Post",
+  "title": "Russian Sabotage Incidents in Europe Up 16% as Arson Doubles: IISS",
+  "url": "https://thedefensepost.com/2026/11/28/iiss-russian-sabotage-europe/",
+  "publication_date": "2026-11-28",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-11-28T23:48:19+00:00\">",
+  "verified_at": "2027-01-01T01:26:49Z",
+  "date_age_band": "0-3m",
+  "key_claim": "IISS counts sabotage up 16% overall, with arson attacks rising from seven to 14 and explosive-device incidents from four to 11 in the year to September 2026.",
+  "frame_summary": "Reports the IISS view that proxies are growing more capable and that arrests and expulsions have not changed Moscow's calculations, although the campaign has failed in its strategic purpose.",
+  "signals_supported": [
+   "Hybrid threats, sabotage and resilience rules"
+  ],
+  "cluster": "Missiles and drones reach allied ground and nearby shipping (Evolving Risk)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Arson attacks rose from seven to 14, and incidents involving improvised explosive devices rose from four to 11",
+  "verbatim_list": [
+   "Russian-linked sabotage incidents in Europe rose about 16 percent in the year to September 2026",
+   "have caused Moscow tactical inconvenience but have not changed its calculations"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": "The IISS paper and press release were found, but iiss.org blocks the desktop browser, so this report of them is cited."
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 3,
+  "publisher": "Stars and Stripes",
+  "title": "From terror plots to sabotage, threats to US military in Europe are mounting",
+  "url": "https://www.stripes.com/theaters/europe/2026-11-13/eucom-iran-russia-bases-threats-23452807.html",
+  "publication_date": "2026-11-13",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-11-13T14:18:35.000Z\">",
+  "verified_at": "2027-01-01T01:26:55Z",
+  "date_age_band": "0-3m",
+  "key_claim": "Twelve B-1 bombers left RAF Fairford in October after a suspected Iran-backed plot, and Iran's security chief said bases in Europe could become targets.",
+  "frame_summary": "Argues threats to US forces in Europe are mounting from both Iran-backed plots and Russian sabotage.",
+  "signals_supported": [
+   "Middle East war spillover onto NATO's southern flank",
+   "Hybrid threats, sabotage and resilience rules"
+  ],
+  "cluster": "Missiles and drones reach allied ground and nearby shipping (Evolving Risk)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "12 B-1 bombers also were removed from RAF Fairford after British authorities uncovered a suspected Iran-backed plot against the installation",
+  "verbatim_list": [
+   "military bases in Europe could become targets in the event of renewed U.S. attacks"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 3,
+  "publisher": "Middle East Forum",
+  "title": "Flash Brief: U.S. Force Posture in the Middle East, December 31, 2026",
+  "url": "https://www.meforum.org/mef-reports/flash-brief-u-s-force-posture-in-the-middle-east-december-31-2026",
+  "publication_date": "2026-12-31",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-12-31T13:31:36.739\">",
+  "verified_at": "2027-01-01T01:27:01Z",
+  "date_age_band": "0-3m",
+  "key_claim": "195 US tankers were listed across Europe and the Middle East on 29 December, and Trump had made no final decision on new strikes on Iran.",
+  "frame_summary": "Catalogues a large US force kept within reach of Iran, partly staged through European bases, while a decision on new strikes is pending.",
+  "signals_supported": [
+   "Middle East war spillover onto NATO's southern flank"
+  ],
+  "cluster": "Missiles and drones reach allied ground and nearby shipping (Evolving Risk)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "195 U.S. Air Force tankers across Europe and the Middle East on December 29",
+  "verbatim_list": [
+   "has not made a final decision on new strikes",
+   "177th Fighter Wing moved through Aviano from December 28"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": "Think-tank with a stated policy position; used for force counts only."
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 3,
+  "publisher": "Splash247",
+  "title": "Finland jails captain and crew member over Baltic cable sabotage",
+  "url": "https://splash247.com/finland-jails-captain-and-crew-member-over-baltic-cable-sabotage/",
+  "publication_date": "2026-11-05",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-11-05T11:14:58+00:00\">",
+  "verified_at": "2027-01-01T01:27:07Z",
+  "date_age_band": "0-3m",
+  "key_claim": "A Helsinki court jailed the Fitburg's captain for three and a half years for deliberately damaging two subsea cables; the ruling is not final.",
+  "frame_summary": "Presents the verdict as Finnish courts asserting jurisdiction over deliberate cable damage that began outside Finland's waters, with appeals still to come.",
+  "signals_supported": [
+   "Critical undersea infrastructure protection"
+  ],
+  "cluster": "Missiles and drones reach allied ground and nearby shipping (Evolving Risk)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "a three-and-a-half-year prison sentence",
+  "verbatim_list": [
+   "for deliberately damaging two subsea telecommunications cables",
+   "dragged its damaged anchor and chain along the seabed for around 130 km"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 2,
+  "publisher": "International Centre for Defence and Security",
+  "title": "Defence Spending: Who Is Doing What? July 2026",
+  "url": "https://icds.ee/en/defence-spending-who-is-doing-what-july-2026/",
+  "publication_date": "2026-07-09",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-07-09T15:19:50+03:00\">",
+  "verified_at": "2027-01-01T01:27:20Z",
+  "date_age_band": "3-6m",
+  "key_claim": "European allies and Canada are expected to spend about $634 billion in 2026, 2.53% of GDP, with five allies above the 3.5% core target.",
+  "frame_summary": "Argues allies are on their way to the new spending targets but face financial and political obstacles and still spend far less than the US.",
+  "signals_supported": [
+   "NATO 5% target and European rearmament"
+  ],
+  "cluster": "US troop plans stay undecided while Europe raises budgets and reserves (Transformation Driver)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "increase their defence budgets to a total of around 634 bn USD, representing 2.53% of their total GDP",
+  "verbatim_list": [
+   "forecast to increase to 42.7% of NATO’s total spending, compared to 40.7% last year",
+   "will already exceed the 3.5% core defence target this year"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": "NATO's own July 2026 table was located but its PDF carries no machine-readable text, so this analysis of it is cited."
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 1,
+  "publisher": "German Federal Government",
+  "title": "Bundestag passes the Reserve Strengthening Act",
+  "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-reservestaerkungsgsetz-2445516",
+  "publication_date": "2026-12-18",
+  "date_source": "byline",
+  "date_evidence": "Visible dateline: Freitag, 18. Dezember 2026",
+  "verified_at": "2027-01-01T01:27:26Z",
+  "date_age_band": "0-3m",
+  "key_claim": "The Bundestag passed a law allowing compulsory call-up of reservists, ending the need for both the reservist's and the employer's consent.",
+  "frame_summary": "Argues the changed threat in Europe requires a larger, reliably available reserve, so voluntary service can no longer be the rule.",
+  "signals_supported": [
+   "NATO 5% target and European rearmament"
+  ],
+  "cluster": "US troop plans stay undecided while Europe raises budgets and reserves (Transformation Driver)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Die verpflichtende Heranziehung wird notwendig, damit Reservisten verlässlich und regelmäßig Dienst leisten können",
+  "verbatim_list": [
+   "Deshalb hat der Bundestag das Reservestärkungsgesetz beschlossen"
+  ],
+  "original_language": "de",
+  "opened_in_browser": true,
+  "notes": "Title translated from German."
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 3,
+  "publisher": "Stars and Stripes",
+  "title": "Congressional defense bill could bolster NATO’s eastern flank amid withdrawal threats",
+  "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html",
+  "publication_date": "2026-12-09",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-12-09T12:17:53.000Z\">",
+  "verified_at": "2027-01-01T01:27:32Z",
+  "date_age_band": "0-3m",
+  "key_claim": "The defence bill would renew limits on cutting US troops in Europe below 76,000, while Trump threatened withdrawals over a shutdown.",
+  "frame_summary": "Presents Congress as trying to restrain a drawdown that the President has threatened and the Pentagon is still reviewing.",
+  "signals_supported": [
+   "US commitment to European defence"
+  ],
+  "cluster": "US troop plans stay undecided while Europe raises budgets and reserves (Transformation Driver)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "The legislation would extend existing restrictions on reducing U.S. troop strength in Europe below 76,000",
+  "verbatim_list": [
+   "About 80,000 American troops are stationed or deployed in Europe",
+   "Trump threatened to pull forces out of Europe, Asia and Africa if Congress fails to reach an agreement",
+   "Warsaw had received indications from the United States that the Pentagon’s review of its military posture in Europe was complete"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 3,
+  "publisher": "ExecutiveGov",
+  "title": "Stalled FY27 NDAA Heads to Democrat-Controlled Congress After Failed Senate Vote",
+  "url": "https://www.executivegov.com/articles/senate-fy27-ndaa-vote-democratic-congress-shift",
+  "publication_date": "2026-12-21",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-12-21T17:39:30-05:00\">",
+  "verified_at": "2027-01-01T01:27:45Z",
+  "date_age_band": "0-3m",
+  "key_claim": "The Senate voted 56-42 on 20 December, four short of the 60 needed to advance the defence bill, leaving it to the new Congress.",
+  "frame_summary": "Presents the annual defence bill as stalled by a dispute over limits on the war with Iran, and now in Democratic hands.",
+  "signals_supported": [
+   "US commitment to European defence"
+  ],
+  "cluster": "US troop plans stay undecided while Europe raises budgets and reserves (Transformation Driver)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "56-42 procedural vote fell four short of the 60 needed to move the legislation forward",
+  "verbatim_list": [
+   "when they take control of both chambers of Congress on Jan. 3"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 2,
+  "publisher": "Center for Strategic and International Studies",
+  "title": "The Europe Force Posture Review and the Transition to NATO 3.0",
+  "url": "https://www.csis.org/analysis/europe-force-posture-review-and-transition-nato-30",
+  "publication_date": "2026-08-25",
+  "date_source": "meta:dc.date",
+  "date_evidence": "<meta name=\"citation_publication_date\" content=\"Tue, 08/25/2026 - 12:00\"> (visible: August 25, 2026)",
+  "verified_at": "2027-01-01T01:27:51Z",
+  "date_age_band": "3-6m",
+  "key_claim": "Announced cuts include 5,000 US troops from Germany and 700 personnel from Romania.",
+  "frame_summary": "Frames NATO 3.0 as a reallocation of responsibilities, not withdrawal; the test is whether Europe closes critical gaps faster than Russia can exploit them.",
+  "signals_supported": [
+   "US commitment to European defence"
+  ],
+  "cluster": "US troop plans stay undecided while Europe raises budgets and reserves (Transformation Driver)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "Recent announcements include a reduction of 5,000 U.S. troops from Germany, of 700 personnel from Romania,",
+  "verbatim_list": [
+   "whether European capability generation can close critical gaps during the transition faster than Russia can exploit them"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 2,
+  "publisher": "Hudson Institute",
+  "title": "How to Make NATO 3.0 Work",
+  "url": "https://www.hudson.org/foreign-policy/how-make-nato-30-work-tsiporah-fried",
+  "publication_date": "2026-09-28",
+  "date_source": "byline",
+  "date_evidence": "Visible date above headline: Sep 28, 2026",
+  "verified_at": "2027-01-01T01:27:57Z",
+  "date_age_band": "3-6m",
+  "key_claim": "Hegseth signed the terms of reference for the US force posture and basing review on 17 July.",
+  "frame_summary": "Argues the review should be judged by the deterrence that remains, not troop counts, and that the transition must avoid a gap Russia could exploit.",
+  "signals_supported": [
+   "US commitment to European defence"
+  ],
+  "cluster": "US troop plans stay undecided while Europe raises budgets and reserves (Transformation Driver)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "On July 17, Secretary of Defense Pete Hegseth signed the Terms of Reference for a review of US force posture and basing",
+  "verbatim_list": null,
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 1,
+  "publisher": "European Commission",
+  "title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+  "publication_date": "2026-12-17",
+  "date_source": "jsonld:datePublished",
+  "date_evidence": "\"datePublished\": \"2026-12-17T16:35:01+01:00\"",
+  "verified_at": "2027-01-01T01:28:03Z",
+  "date_age_band": "0-3m",
+  "key_claim": "Ten countries were tentatively allocated almost €12.7 billion; 21 states have taken over €141 billion and €18.3 billion has been paid out to 13.",
+  "frame_summary": "Presents SAFE as a large, favourable loan scheme that lets member states scale up defence procurement quickly and work with Ukraine.",
+  "signals_supported": [
+   "EU defence-industrial programme (EDIP, EDPCIs and SAFE)"
+  ],
+  "cluster": "Europe moves from approving defence money to ordering and building (Emerging Opportunity)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "21 Member States have taken up over €141 billion in loans offered on very favourable terms",
+  "verbatim_list": [
+   "ten Member States expressed interest in a total of almost €12.7 billion in financial assistance",
+   "disbursed €18.3 billion across 13 Member States",
+   "to be presented by 15 February 2027",
+   "€3.2 billion to enhance defence cooperation with Ukraine"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 1,
+  "publisher": "NATO",
+  "title": "Four Allies to purchase Patriot interceptors through NATO's procurement agency",
+  "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/15/four-allies-to-purchase-patriot-interceptors-through-natos-procurement-agency",
+  "publication_date": "2026-12-15",
+  "date_source": "byline",
+  "date_evidence": "Visible dateline: 15 December 2026",
+  "verified_at": "2027-01-01T01:28:16Z",
+  "date_age_band": "0-3m",
+  "key_claim": "NATO's procurement agency awarded a €2.42 billion contract for Patriot interceptors for Germany, the Netherlands, Spain and Sweden, to be built in Germany.",
+  "frame_summary": "Presents the pooled order as strengthening both allied air defence and European industrial capacity.",
+  "signals_supported": [
+   "Air defence procurement for Ukraine and Europe"
+  ],
+  "cluster": "Europe moves from approving defence money to ordering and building (Emerging Opportunity)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "€2.42 billion contract to produce Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden",
+  "verbatim_list": [
+   "The award is the first under a new five-year framework agreement"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": "The agency's own release sits behind a bot check that the desktop browser did not pass, so NATO's own news page is cited."
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 3,
+  "publisher": "Robotics & Automation News",
+  "title": "German-Ukrainian venture says it produced 10,000 drones in 10 months",
+  "url": "https://roboticsandautomationnews.com/2026/12/15/german-ukrainian-venture-says-it-produced-10000-drones-in-10-months/108698/",
+  "publication_date": "2026-12-15",
+  "date_source": "meta:article:published_time",
+  "date_evidence": "<meta property=\"article:published_time\" content=\"2026-12-15T10:40:08+00:00\">",
+  "verified_at": "2027-01-01T01:28:22Z",
+  "date_age_band": "0-3m",
+  "key_claim": "Quantum Frontline Industries says it built 10,000 Ukrainian-designed Linza drones in Germany in ten months; the figures are the companies' own.",
+  "frame_summary": "Presents the venture as a rapid ramp-up of Ukrainian design in German factories, while stressing the numbers are not independently assessed.",
+  "signals_supported": [
+   "Ukrainian drone innovation scaling into Europe"
+  ],
+  "cluster": "Europe moves from approving defence money to ordering and building (Emerging Opportunity)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "it manufactured 10,000 Linza 3.0 drones in Germany in ten months, completing its first production contract ahead of schedule",
+  "verbatim_list": [
+   "The figures and claims about production timing come from the companies"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ },
+ {
+  "topic": "Defence, Security and Resilience",
+  "tier": 1,
+  "publisher": "European Parliament",
+  "title": "Defence Readiness Omnibus: Legislative Train Schedule",
+  "url": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-defence-omnibus",
+  "publication_date": "2026-12-13",
+  "date_source": "byline",
+  "date_evidence": "Information updated as of 13/12/2026 (13 December 2026)",
+  "verified_at": "2027-01-01T01:28:28Z",
+  "date_age_band": "0-3m",
+  "key_claim": "The Council adopted the three defence omnibus acts on 9 October 2026 and they were signed on 21 October.",
+  "frame_summary": "Describes the package as adapting peacetime EU rules so defence projects can be permitted, funded and bought faster.",
+  "signals_supported": [
+   "EU defence-industrial programme (EDIP, EDPCIs and SAFE)"
+  ],
+  "cluster": "Europe moves from approving defence money to ordering and building (Emerging Opportunity)",
+  "is_evergreen": false,
+  "is_structural_anchor": false,
+  "paywalled": false,
+  "treat_directionally": false,
+  "claim_strength": "verbatim",
+  "verbatim_quote": "The Council adopted the acts on 9 October 2026",
+  "verbatim_list": [
+   "The final acts were signed on 21 October"
+  ],
+  "original_language": "en",
+  "opened_in_browser": true,
+  "notes": ""
+ }
+]
